@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T19:54:20.651305+00:00",
+ "updated_at": "2026-11-28T18:47:14.709743+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -9,24 +9,23 @@
    "read_by": "cleaner"
   },
   "AL": {
-   "rows": 40,
+   "rows": 39,
    "latest_notice": "2026-11-06",
    "status": "ok",
-   "error": "Traceback (most recent call last): | IndexError: list index out of range",
-   "read_by": "kept from 2026-11-26 (state site did not answer today: no data from the state site)"
+   "read_by": "raw columns"
   },
   "AR": {
    "rows": 0,
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 25,
-   "latest_notice": "2026-09-15",
+   "rows": 63,
+   "latest_notice": "2026-11-18",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1675,
+   "rows": 1654,
    "latest_notice": "2026-11-18",
    "status": "ok",
    "read_by": "cleaner"
@@ -56,7 +55,7 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 257,
+   "rows": 256,
    "latest_notice": "2026-11-20",
    "status": "ok",
    "read_by": "direct reader"
@@ -86,7 +85,7 @@
    "read_by": "direct reader"
   },
   "IL": {
-   "rows": 122,
+   "rows": 120,
    "latest_notice": "2026-11-05",
    "status": "ok",
    "read_by": "cleaner"
@@ -138,7 +137,7 @@
    "read_by": "direct reader"
   },
   "MN": {
-   "rows": 41,
+   "rows": 52,
    "latest_notice": "2026-12-04",
    "status": "ok",
    "read_by": "direct reader"
@@ -184,8 +183,8 @@
    "status": "not published: New Hampshire does not post a WARN list (notices go to NH Employment Security)"
   },
   "NJ": {
-   "rows": 94,
-   "latest_notice": "2027-01-21",
+   "rows": 95,
+   "latest_notice": "2027-01-27",
    "status": "ok",
    "read_by": "raw columns"
   },
@@ -203,7 +202,7 @@
    "rows": 207,
    "latest_notice": "2026-11-04",
    "status": "ok",
-   "error": "2026-11-27 19:45:12,674 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-11-28 18:41:04,172 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-11-24 (state site did not answer today: no data from the state site)"
   },
   "OH": {
@@ -252,11 +251,11 @@
    "rows": 63,
    "latest_notice": "2026-11-09",
    "status": "ok",
-   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "2026-11-28 18:42:11,679 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-11-25 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
-   "rows": 108,
+   "rows": 106,
    "latest_notice": "2026-06-23",
    "status": "ok",
    "read_by": "direct reader"
@@ -268,7 +267,7 @@
    "read_by": "cleaner"
   },
   "VA": {
-   "rows": 78,
+   "rows": 77,
    "latest_notice": "2026-11-13",
    "status": "ok",
    "read_by": "cleaner"
