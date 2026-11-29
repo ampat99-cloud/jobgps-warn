@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T18:47:14.709743+00:00",
+ "updated_at": "2026-11-29T19:12:16.810932+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -9,7 +9,7 @@
    "read_by": "cleaner"
   },
   "AL": {
-   "rows": 39,
+   "rows": 36,
    "latest_notice": "2026-11-06",
    "status": "ok",
    "read_by": "raw columns"
@@ -19,13 +19,13 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 63,
+   "rows": 54,
    "latest_notice": "2026-11-18",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1654,
+   "rows": 1651,
    "latest_notice": "2026-11-18",
    "status": "ok",
    "read_by": "cleaner"
@@ -55,7 +55,7 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 256,
+   "rows": 255,
    "latest_notice": "2026-11-20",
    "status": "ok",
    "read_by": "direct reader"
@@ -79,7 +79,7 @@
    "read_by": "cleaner"
   },
   "ID": {
-   "rows": 9,
+   "rows": 8,
    "latest_notice": "2026-09-17",
    "status": "ok",
    "read_by": "direct reader"
@@ -202,7 +202,7 @@
    "rows": 207,
    "latest_notice": "2026-11-04",
    "status": "ok",
-   "error": "2026-11-28 18:41:04,172 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-11-29 19:06:00,977 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-11-24 (state site did not answer today: no data from the state site)"
   },
   "OH": {
@@ -218,7 +218,7 @@
    "read_by": "cleaner"
   },
   "OR": {
-   "rows": 102,
+   "rows": 97,
    "latest_notice": "2026-10-30",
    "status": "ok",
    "read_by": "cleaner"
@@ -251,7 +251,7 @@
    "rows": 63,
    "latest_notice": "2026-11-09",
    "status": "ok",
-   "error": "2026-11-28 18:42:11,679 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-11-29 19:07:07,690 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-11-25 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
@@ -285,7 +285,7 @@
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 869,
+   "rows": 868,
    "latest_notice": "2026-11-17",
    "status": "ok",
    "read_by": "cleaner"
