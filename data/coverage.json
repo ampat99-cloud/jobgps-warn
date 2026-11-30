@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T19:12:16.810932+00:00",
+ "updated_at": "2026-11-30T23:53:12.050805+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -55,8 +55,8 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 255,
-   "latest_notice": "2026-11-20",
+   "rows": 256,
+   "latest_notice": "2026-11-30",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -137,7 +137,7 @@
    "read_by": "direct reader"
   },
   "MN": {
-   "rows": 52,
+   "rows": 51,
    "latest_notice": "2026-12-04",
    "status": "ok",
    "read_by": "direct reader"
@@ -155,8 +155,8 @@
    "read_by": "direct reader"
   },
   "MT": {
-   "rows": 6,
-   "latest_notice": "2026-07-21",
+   "rows": 7,
+   "latest_notice": "2026-11-05",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -202,7 +202,7 @@
    "rows": 207,
    "latest_notice": "2026-11-04",
    "status": "ok",
-   "error": "2026-11-29 19:06:00,977 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-11-30 23:47:39,129 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-11-24 (state site did not answer today: no data from the state site)"
   },
   "OH": {
@@ -251,7 +251,7 @@
    "rows": 63,
    "latest_notice": "2026-11-09",
    "status": "ok",
-   "error": "2026-11-29 19:07:07,690 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-11-30 23:48:41,420 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-11-25 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
@@ -279,7 +279,7 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 203,
+   "rows": 202,
    "latest_notice": "2027-01-26",
    "status": "ok",
    "read_by": "cleaner"
