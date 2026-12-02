@@ -26,8 +26,14 @@
   },
   "FL": {
    "ok": true,
-   "rows": 494,
+   "rows": 495,
    "sample": [
+    {
+     "company": "Federal Highway Acquisition LLC, d/b/a The Big Easy Casino",
+     "notice_date": "12-01-26",
+     "location": "831 North Federal Highway HALLANDALE, FL, 33009",
+     "jobs": 256
+    },
     {
      "company": "Sea Pines Rehabilitation Hospital",
      "notice_date": "11-30-26",
@@ -39,12 +45,6 @@
      "notice_date": "11-20-26",
      "location": "3100 SE. Maricamp Road OCALA, FL, 34471",
      "jobs": 80
-    },
-    {
-     "company": "Convey Health Solutions",
-     "notice_date": "11-17-26",
-     "location": "100 SE 3rd Ave, Suite 2600 (26th Floor), Fort Lauderdale MULTIPLE LOCATIONS, FL, 33394",
-     "jobs": 59
     }
    ]
   },
@@ -338,8 +338,14 @@
   },
   "WV": {
    "ok": true,
-   "rows": 57,
+   "rows": 58,
    "sample": [
+    {
+     "company": "Marfork Coal Company",
+     "notice_date": "12/1/26",
+     "location": "",
+     "jobs": null
+    },
     {
      "company": "ECM Energy Services",
      "notice_date": "8/19/26",
@@ -349,12 +355,6 @@
     {
      "company": "Eagle Horizon Resources",
      "notice_date": "2026-08-01",
-     "location": "",
-     "jobs": null
-    },
-    {
-     "company": "Workforce July 2026 revisedsigned",
-     "notice_date": "2026-07-01",
      "location": "",
      "jobs": null
     }
@@ -597,11 +597,11 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 159515,
+   "len": 113828,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
-   "dataTable": "ref='https://www.tcsg.edu/wp-content/plugins/bb-plugin/css/build/wp-editor.bundle.min.css' media='all' />\n<link rel='stylesheet' id='datatables-css' href='https://cdn.datatables.net/1.12.1/css/jquery.dataTables.min.css' media='all' />\n<link rel='stylesheet' id='datatables-responsive-css' href='https://cdn.datatables.net/responsive/2.3.0/css/responsive.dataTables.min.css' media='all' />\n<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v6.5.0/css/v4-shims.css' media='all' integrity=\"sha384-Gchs3pk5vJ6rNXyLYEW0h4LxMtAZtY6TI1xrFSBYD6AVTmQTwqBWkrQgHYjVFH98\" crossorigin=\"anonymous\" />\n<style id=\"global-styles-inline-css\">\n:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--w",
+   "dataTable": "rity=\"sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B\" crossorigin=\"anonymous\" />\n<link rel='stylesheet' id='datatables-css' href='https://cdn.datatables.net/1.12.1/css/jquery.dataTables.min.css' media='all' />\n<link rel='stylesheet' id='datatables-responsive-css' href='https://cdn.datatables.net/responsive/2.3.0/css/responsive.dataTables.min.css' media='all' />\n<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v6.5.0/css/v4-shims.css' media='all' integrity=\"sha384-Gchs3pk5vJ6rNXyLYEW0h4LxMtAZtY6TI1xrFSBYD6AVTmQTwqBWkrQgHYjVFH98\" crossorigin=\"anonymous\" />\n<style id=\"global-styles-inline-css\">\n:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--w",
    "gv-container": "b9c06eff7394bde17d6003e1fb372bc62b79eb19fec15915c05e1&quot;}\" data-gv-history=\"1\"><div id=\"gv-view-77460-1\" class=\"gv-template-datatables\"><div id=\"gv-datatables-77460\" class=\"gv-datatables-container gv-container gv-container-77460 gv-container-no-results\">\n<section data-gv-entries=\"gv-view-77460-1\" class=\"gv-entries\" role=\"region\" aria-labelledby=\"gv-view-77460-1-entries-label gv-view-77460-title\"><h2 id=\"gv-view-77460-1-entries-label\" class=\"gv-entries-title screen-reader-text\">Results</h2><table data-viewid=\"77460\" class=\"gv-datatables display dataTable  nowrap\">\n\t<thead>\n\t\t\t\t<tr>\n\t\t\t<th id=\"gv-field-57-96\" class=\"gv-field-57-96 \"  scope=\"col\"><span class=\"gv-field-label\">GA WARN ID</span></th><th id=\"gv-field-57-4\" class=\"gv-field-57-4 \"  scope=\"col\"><span class=\"gv-field-label\">Compan",
    "view_id": "77460",
    "gravityview/v1": "iew-title\" hidden>, WFD WARN Notice (Public)</span><div class=\"gv-view-scaffold gv-view-scaffold--bare\"><div class=\"gv-view-output\" data-view-id=\"77460\" data-gv-endpoint=\"https://www.tcsg.edu/wp-json/gravityview/v1/views/77460/refresh\" data-gv-nonce=\"\" data-gv-scope=\"{&quot;post_id&quot;:77462,&quot;embed&quot;:&quot;523d5378892e&quot;,&quot;embed_state&quot;:&quot;eyJ2IjoxLCJzaXRlIjoxLCJ2aWV3Ijo3NzQ2MCwicG9zdCI6Nzc0NjIsInVzZXIiOjAsImVtYmVkIjoiNTIzZDUzNzg4OTJlIiwiYXR0cyI6eyJpZCI6Nzc0NjAsImNsYXNzIjoiIiwiZGV0YWlsIjpudWxsfX0.d5af087bbb0b9c06eff7394bde17d6003e1fb372bc62b79eb19fec15915c05e1&quot;}\" data-gv-history=\"1\"><div id=\"gv-view-77460-1\" class=\"gv-template-datatables\"><div id=\"gv-datatables-77460\" class=\"gv-datatables-container gv-container gv-container-77460 gv-container-no-results\">\n<se",
@@ -639,13 +639,13 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'a430a78fd2', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '23272366cf1b', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'a0c7ecb087', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
   "GA_response_head": [
    200,
-   "{\"draw\":1,\"recordsTotal\":294,\"recordsFiltered\":294,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92174\\/\\\">GA202600030<\\/a>\",\"1\":\"KPS Global LLC\",\"2\":\"November 17, 2026\",\"3\":\"82\",\"4\":\"92174\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92174,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":33.67219200000000256522980635054409503936767578125,\"long\":-83.9884502000000026100678951479494571685791015625,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92174\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a dat",
+   "{\"draw\":1,\"recordsTotal\":294,\"recordsFiltered\":294,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92174\\/\\\">GA202600030<\\/a>\",\"1\":\"KPS Global LLC\",\"2\":\"November 17, 2026\",\"3\":\"82\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92174,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":33.67219200000000256522980635054409503936767578125,\"long\":-83.9884502000000026100678951479494571685791015625,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92174\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a data-gv-",
    [
     "action",
     "view_id",
@@ -2014,7 +2014,7 @@
   "WV_letters": [
    [
     "https://workforcewv.org/businesses/layoffs-downsizing/warn-listing/",
-    57
+    58
    ]
   ],
   "HI_letters": [
