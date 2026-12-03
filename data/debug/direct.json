@@ -170,8 +170,14 @@
   },
   "GA": {
    "ok": true,
-   "rows": 294,
+   "rows": 295,
    "sample": [
+    {
+     "company": "Flock",
+     "notice_date": "December 2, 2026",
+     "location": "",
+     "jobs": 391
+    },
     {
      "company": "KPS Global LLC",
      "notice_date": "November 17, 2026",
@@ -183,12 +189,6 @@
      "notice_date": "November 16, 2026",
      "location": "",
      "jobs": 140
-    },
-    {
-     "company": "Mueller Water Products",
-     "notice_date": "November 10, 2026",
-     "location": "",
-     "jobs": 66
     }
    ]
   },
@@ -597,7 +597,7 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 113828,
+   "len": 113829,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
@@ -612,7 +612,7 @@
     "{\"code\":\"rest_forbidden\",\"message\":\"You are not allowed to view this content.\",\"data\":{\"status\":403}}"
    ],
    "rest_rows": 0,
-   "datatables_rows": 294
+   "datatables_rows": 295
   },
   "GA_cfg": {
    "keys": [
@@ -639,13 +639,13 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'a0c7ecb087', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '919391d19d', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
   "GA_response_head": [
    200,
-   "{\"draw\":1,\"recordsTotal\":294,\"recordsFiltered\":294,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92174\\/\\\">GA202600030<\\/a>\",\"1\":\"KPS Global LLC\",\"2\":\"November 17, 2026\",\"3\":\"82\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92174,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":33.67219200000000256522980635054409503936767578125,\"long\":-83.9884502000000026100678951479494571685791015625,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92174\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a data-gv-",
+   "{\"draw\":1,\"recordsTotal\":295,\"recordsFiltered\":295,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92310\\/\\\">GA202600031<\\/a>\",\"1\":\"Flock\",\"2\":\"December 2, 2026\",\"3\":\"391\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92310,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":33.8439101000000022168023861013352870941162109375,\"long\":-84.427585300000004053799784742295742034912109375,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92310\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a data-gv-export-labe",
    [
     "action",
     "view_id",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T08:23:19.473377+00:00",
+ "updated_at": "2026-12-03T13:06:30.765832+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -9,7 +9,7 @@
    "read_by": "cleaner"
   },
   "AL": {
-   "rows": 36,
+   "rows": 35,
    "latest_notice": "2026-11-06",
    "status": "ok",
    "error": "Traceback (most recent call last): | ModuleNotFoundError: No module named 'niquests'",
@@ -20,13 +20,13 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 25,
-   "latest_notice": "2026-09-15",
+   "rows": 56,
+   "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1669,
+   "rows": 1620,
    "latest_notice": "2026-11-30",
    "status": "ok",
    "read_by": "cleaner"
@@ -62,8 +62,8 @@
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 97,
-   "latest_notice": "2026-11-17",
+   "rows": 98,
+   "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -163,7 +163,7 @@
    "read_by": "cleaner"
   },
   "NC": {
-   "rows": 49,
+   "rows": 48,
    "latest_notice": "2026-03-24",
    "status": "ok",
    "read_by": "direct reader"
@@ -185,8 +185,8 @@
    "status": "not published: New Hampshire does not post a WARN list (notices go to NH Employment Security)"
   },
   "NJ": {
-   "rows": 96,
-   "latest_notice": "2027-01-31",
+   "rows": 97,
+   "latest_notice": "2027-02-01",
    "status": "ok",
    "read_by": "raw columns"
   },
@@ -219,14 +219,14 @@
    "read_by": "cleaner"
   },
   "OR": {
-   "rows": 99,
+   "rows": 95,
    "latest_notice": "2026-12-01",
    "status": "ok",
    "read_by": "cleaner"
   },
   "PA": {
-   "rows": 68,
-   "latest_notice": "2027-01-18",
+   "rows": 69,
+   "latest_notice": "2027-02-01",
    "status": "ok",
    "read_by": "raw columns"
   },
@@ -255,7 +255,7 @@
    "read_by": "cleaner"
   },
   "TX": {
-   "rows": 106,
+   "rows": 102,
    "latest_notice": "2026-06-23",
    "status": "ok",
    "read_by": "direct reader"
@@ -268,7 +268,7 @@
   },
   "VA": {
    "rows": 77,
-   "latest_notice": "2026-11-13",
+   "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "cleaner"
   },
