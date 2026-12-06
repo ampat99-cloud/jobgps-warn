@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T19:11:35.387803+00:00",
+ "updated_at": "2026-12-06T19:00:45.102406+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -20,19 +20,19 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 57,
-   "latest_notice": "2026-12-02",
+   "rows": 25,
+   "latest_notice": "2026-09-15",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1620,
+   "rows": 1554,
    "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CO": {
-   "rows": 59,
+   "rows": 58,
    "latest_notice": "2026-11-19",
    "status": "ok",
    "read_by": "direct reader"
@@ -62,7 +62,7 @@
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 96,
+   "rows": 95,
    "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "direct reader"
@@ -87,7 +87,7 @@
    "read_by": "direct reader"
   },
   "IL": {
-   "rows": 120,
+   "rows": 119,
    "latest_notice": "2026-12-01",
    "status": "ok",
    "read_by": "cleaner"
@@ -111,7 +111,7 @@
    "read_by": "cleaner"
   },
   "LA": {
-   "rows": 25,
+   "rows": 24,
    "latest_notice": "2026-11-10",
    "status": "ok",
    "read_by": "direct reader"
@@ -122,7 +122,7 @@
    "error": "Traceback (most recent call last): | TypeError: write() argument must be str, not None"
   },
   "MD": {
-   "rows": 157,
+   "rows": 156,
    "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "direct reader"
@@ -140,13 +140,13 @@
    "read_by": "direct reader"
   },
   "MN": {
-   "rows": 50,
+   "rows": 46,
    "latest_notice": "2026-12-04",
    "status": "ok",
    "read_by": "direct reader"
   },
   "MO": {
-   "rows": 45,
+   "rows": 44,
    "latest_notice": "2026-11-23",
    "status": "ok",
    "read_by": "direct reader"
@@ -187,7 +187,7 @@
   },
   "NJ": {
    "rows": 97,
-   "latest_notice": "2027-02-01",
+   "latest_notice": "2027-02-04",
    "status": "ok",
    "read_by": "raw columns"
   },
@@ -253,11 +253,10 @@
    "rows": 60,
    "latest_notice": "2026-12-01",
    "status": "ok",
-   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "read_by": "kept from 2026-12-04 (state site did not answer today: state site refuses automated reading today (403))"
+   "read_by": "raw columns"
   },
   "TX": {
-   "rows": 95,
+   "rows": 92,
    "latest_notice": "2026-06-23",
    "status": "ok",
    "read_by": "direct reader"
@@ -269,7 +268,7 @@
    "read_by": "cleaner"
   },
   "VA": {
-   "rows": 77,
+   "rows": 75,
    "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "cleaner"
@@ -281,7 +280,7 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 203,
+   "rows": 200,
    "latest_notice": "2027-01-31",
    "status": "ok",
    "read_by": "cleaner"
