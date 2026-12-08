@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T00:09:40.059376+00:00",
+ "updated_at": "2026-12-08T22:12:30.493648+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -12,8 +12,7 @@
    "rows": 34,
    "latest_notice": "2026-11-06",
    "status": "ok",
-   "error": "Traceback (most recent call last): | ModuleNotFoundError: No module named 'niquests'",
-   "read_by": "kept from 2026-11-30 (state site did not answer today: no data from the state site)"
+   "read_by": "cleaner"
   },
   "AR": {
    "rows": 0,
@@ -26,21 +25,20 @@
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1520,
-   "latest_notice": "2026-12-02",
+   "rows": 1567,
+   "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "2026-12-08 00:02:24,246 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-06 (state site did not answer today: no data from the state site)"
+   "read_by": "cleaner"
   },
   "CO": {
-   "rows": 58,
-   "latest_notice": "2026-11-19",
+   "rows": 60,
+   "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "direct reader"
   },
   "CT": {
-   "rows": 21,
-   "latest_notice": "2026-12-01",
+   "rows": 22,
+   "latest_notice": "2026-12-07",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -75,11 +73,10 @@
    "read_by": "direct reader"
   },
   "IA": {
-   "rows": 109,
-   "latest_notice": "2026-11-30",
+   "rows": 111,
+   "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "KeyError: 'Company' / raw: raw columns not recognised: ['CNH Industrial America LLC ', '1930 Des Moines Ave', 'Burlington', 'Des Moines', 'IA', '52601', 'Closing ', '4', '2026-01-20 00:00:00', '2026-04-01 00:00:00', 'Mississippi Valley ', 'Manufacturing ']",
-   "read_by": "kept from 2026-12-03 (state site did not answer today: could not be read)"
+   "read_by": "cleaner"
   },
   "ID": {
    "rows": 8,
@@ -118,12 +115,13 @@
    "read_by": "direct reader"
   },
   "MA": {
-   "rows": 0,
-   "status": "state site blocks data-centre servers (403); JobGPS reads it in the user's browser instead",
-   "error": "Traceback (most recent call last): | TypeError: write() argument must be str, not None"
+   "rows": 62,
+   "latest_notice": "2026-06-24",
+   "status": "ok",
+   "read_by": "direct reader"
   },
   "MD": {
-   "rows": 156,
+   "rows": 157,
    "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "direct reader"
@@ -147,8 +145,8 @@
    "read_by": "direct reader"
   },
   "MO": {
-   "rows": 45,
-   "latest_notice": "2026-12-07",
+   "rows": 40,
+   "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -251,8 +249,8 @@
    "read_by": "cleaner"
   },
   "TN": {
-   "rows": 61,
-   "latest_notice": "2026-12-07",
+   "rows": 62,
+   "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -281,8 +279,8 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 200,
-   "latest_notice": "2027-01-31",
+   "rows": 201,
+   "latest_notice": "2027-02-02",
    "status": "ok",
    "read_by": "cleaner"
   },

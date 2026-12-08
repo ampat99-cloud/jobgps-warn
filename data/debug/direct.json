@@ -50,8 +50,14 @@
   },
   "MD": {
    "ok": true,
-   "rows": 269,
+   "rows": 270,
    "sample": [
+    {
+     "company": "The Catalight Foundation",
+     "notice_date": "12/01/2026",
+     "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
+     "jobs": 1
+    },
     {
      "company": "Enterprise Community Partners, Inc.",
      "notice_date": "12/03/2026",
@@ -63,12 +69,6 @@
      "notice_date": "11/17/2026",
      "location": "10 Loveton Circle Sparks, MD 21152",
      "jobs": 37
-    },
-    {
-     "company": "Full Steam Staffing, LLC",
-     "notice_date": "11/17/2026",
-     "location": "9090 Whiskey Bottom Road Laurel, MD 20723",
-     "jobs": 357
     }
    ]
   },
@@ -122,7 +122,7 @@
   },
   "CO": {
    "ok": true,
-   "rows": 118,
+   "rows": 120,
    "sample": [
     {
      "company": "TIAA",
@@ -155,16 +155,16 @@
      "jobs": 136
     },
     {
-     "company": "Detroit Chassis, LLC",
-     "notice_date": "2026-11-04",
-     "location": "6501 Lynch Road, Detroit, MI 48234",
-     "jobs": 175
-    },
-    {
      "company": "Family Endeavors, Inc.",
      "notice_date": "2026-11-04",
      "location": "Remote",
      "jobs": 8
+    },
+    {
+     "company": "Northpointe Bank",
+     "notice_date": "2026-11-04",
+     "location": "Clinton, Kent",
+     "jobs": 338
     }
    ]
   },
@@ -314,7 +314,7 @@
   },
   "MO": {
    "ok": true,
-   "rows": 89,
+   "rows": 41,
    "sample": [
     {
      "company": "TelaForce, LLC",
@@ -438,9 +438,28 @@
    ]
   },
   "MA": {
-   "ok": false,
-   "rows": 0,
-   "sample": []
+   "ok": true,
+   "rows": 367,
+   "sample": [
+    {
+     "company": "Peabody Opco, LLC (f/k/a Christianbook, LLC) and Peabody Fulfillment, LLC (f/k/a Christianbook Fulfillment, LLC) (aka Christianbook Entities)",
+     "notice_date": "2026-06-24",
+     "location": "Peabody, MA",
+     "jobs": 125
+    },
+    {
+     "company": "The Coca-Cola Company",
+     "notice_date": "2026-06-15",
+     "location": "Northampton",
+     "jobs": 175
+    },
+    {
+     "company": "SMBC Manubank (dba JeniusBank)",
+     "notice_date": "2026-06-05",
+     "location": "Statewide",
+     "jobs": 2
+    }
+   ]
   },
   "TX": {
    "ok": true,
@@ -597,7 +616,7 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 115430,
+   "len": 115429,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
@@ -639,7 +658,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'bc856d654e', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '245d0322e2', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
@@ -1725,6 +1744,18 @@
    ],
    [
     [
+     "Received Date",
+     "Effective Date",
+     "Type (Layoff, Closure)",
+     "Affected Total",
+     "Employer",
+     "City",
+     "County",
+     "Notification (WARN, Non- WARN)"
+    ]
+   ],
+   [
+    [
      "Cygnus Home Service, LLC (dba Yelloh)",
      "Nationwide",
      "9/23/2024 11/22/2024",
@@ -2139,6 +2170,18 @@
      "1",
      ""
     ]
+   ],
+   [
+    [
+     "Received Date",
+     "Effective Date",
+     "Type (Layoff, Closure)",
+     "Affected Total",
+     "Employer",
+     "City",
+     "County",
+     "Notification (WARN, Non- WARN)"
+    ]
    ]
   ],
   "MN_pdfs": [
@@ -2314,11 +2357,21 @@
   "NV_pdfs": [
    [
     "WARN_and_NonWARN_Master_w_Logo_2026.pdf",
-    "HTTPError: 403 Client Error: Forbidden for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2026.pdf"
+    [
+     "Received Date",
+     "Effective Date",
+     "Type (Layoff, Closure)",
+     "Affected Total",
+     "Employer",
+     "City",
+     "County",
+     "Notification (WARN, Non- WARN)"
+    ],
+    0
    ],
    [
     "WARN_and_NonWARN_Master_w_Logo_2025.pdf",
-    "HTTPError: 403 Client Error: Forbidden for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2025.pdf"
+    "HTTPError: 404 Client Error: Not Found for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2025.pdf"
    ]
   ],
   "ND_pdfs": [
@@ -2338,11 +2391,219 @@
   "MA_discover": [
    [
     "https://www.mass.gov/info-details/worker-adjustment-and-retraining-act-warn-weekly-report",
-    "HTTPError"
+    0,
+    []
    ],
    [
     "https://www.mass.gov/info-details/worker-adjustment-and-retraining-notification-act-warn-layoff-and-closure-updates",
-    "HTTPError"
+    0,
+    []
+   ],
+   [
+    "https://www.mass.gov/doc/fy26-warn-report-0/download",
+    85,
+    [
+     [
+      "RECEIVED",
+      "EMPLOYER",
+      "CITY/TOWN",
+      "REGION",
+      "DATE(S) OF LAYOFFS",
+      "# EMPLOYEES IMPACTED",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   ],
+   [
+    "https://www.mass.gov/doc/fy25-warn-report/download",
+    101,
+    [
+     [
+      "RECEIVED",
+      "EMPLOYER",
+      "CITY/TOWN",
+      "REGION",
+      "DATE(S) OF LAYOFFS",
+      "# EMPLOYEES IMPACTED"
+     ],
+     [
+      "RECEIVED",
+      "EMPLOYER",
+      "CITY/TOWN",
+      "REGION",
+      "DATE(S) OF LAYOFFS",
+      "# EMPLOYEES IMPACTED"
+     ]
+    ]
+   ],
+   [
+    "https://www.mass.gov/doc/fy24-warn-report/download",
+    70,
+    [
+     [
+      "RECEIVED",
+      "EMPLOYER",
+      "CITY/TOWN",
+      "REGION",
+      "DATE(S) OF LAYOFFS",
+      "# EMPLOYEES IMPACTED"
+     ]
+    ]
+   ],
+   [
+    "https://www.mass.gov/doc/fy23-warn-report/download",
+    80,
+    [
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City/State",
+      "Layoff Date",
+      "# Affected",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   ],
+   [
+    "https://www.mass.gov/doc/fy22-warn-report/download",
+    35,
+    [
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected"
+     ],
+     [],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ],
+     [
+      "Date Received",
+      "Company Name",
+      "City",
+      "Layoff Date",
+      "# Affected",
+      ""
+     ]
+    ]
    ]
   ],
   "TX_twc": {
