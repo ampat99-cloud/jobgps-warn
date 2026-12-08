@@ -2,8 +2,14 @@
  "report": {
   "OH": {
    "ok": true,
-   "rows": 171,
+   "rows": 172,
    "sample": [
+    {
+     "company": "Catalight",
+     "notice_date": "12/5/2026",
+     "location": "Unknown/Unknown",
+     "jobs": 1
+    },
     {
      "company": "American Fine Sinter Co, Ltd.",
      "notice_date": "12/4/2026",
@@ -15,12 +21,6 @@
      "notice_date": "11/18/2026",
      "location": "Orrville/Wayne",
      "jobs": 73
-    },
-    {
-     "company": "National Distribution Centers",
-     "notice_date": "11/17/2026",
-     "location": "Groveport/Franklin",
-     "jobs": 149
     }
    ]
   },
@@ -161,10 +161,10 @@
      "jobs": 175
     },
     {
-     "company": "ADAC Automotive",
+     "company": "Family Endeavors, Inc.",
      "notice_date": "2026-11-04",
-     "location": "6138 Riverside Drive, Saranac, MI 48881",
-     "jobs": 98
+     "location": "Remote",
+     "jobs": 8
     }
    ]
   },
@@ -314,7 +314,7 @@
   },
   "MO": {
    "ok": true,
-   "rows": 88,
+   "rows": 89,
    "sample": [
     {
      "company": "TelaForce, LLC",
@@ -639,7 +639,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '3a599731b4', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'bc856d654e', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
