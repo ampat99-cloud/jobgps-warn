@@ -122,7 +122,7 @@
   },
   "CO": {
    "ok": true,
-   "rows": 120,
+   "rows": 121,
    "sample": [
     {
      "company": "TIAA",
@@ -146,8 +146,14 @@
   },
   "MI": {
    "ok": true,
-   "rows": 131,
+   "rows": 132,
    "sample": [
+    {
+     "company": "Eurofins Professional Scientific Services Midwest, LLC",
+     "notice_date": "2026-12-10",
+     "location": "333 Portage St. #300, Kalamazoo, MI 49007",
+     "jobs": 71
+    },
     {
      "company": "AUTOKINITON (Euclid Manufacturing Co.)",
      "notice_date": "2026-11-20",
@@ -159,12 +165,6 @@
      "notice_date": "2026-11-04",
      "location": "6501 Lynch Road, Detroit, MI 48234",
      "jobs": 175
-    },
-    {
-     "company": "Family Endeavors, Inc.",
-     "notice_date": "2026-11-04",
-     "location": "Remote",
-     "jobs": 8
     }
    ]
   },
@@ -241,27 +241,12 @@
    ]
   },
   "LA": {
-   "ok": true,
-   "rows": 45,
-   "sample": [
-    {
-     "company": "Dr. Reddy\u2019s Laboratories 8800 Line Ave Shreveport, LA 71106",
-     "notice_date": "1/7/25",
-     "location": "",
-     "jobs": 107
-    },
-    {
-     "company": "International Paper Company 4537 Hwy 480 Campti, LA 71411",
-     "notice_date": "2/13/25",
-     "location": "",
-     "jobs": 481
-    },
-    {
-     "company": "Boeing Company 13800 Old Gentilly Rd New Orleans, LA 70129",
-     "notice_date": "2/15/25",
-     "location": "",
-     "jobs": 89
-    }
+   "ok": false,
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.laworks.net/Downloads/Downloads_WFD.asp",
+   "where": [
+    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
+    "    raise HTTPError(http_error_msg, response=self)",
+    "requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://www.laworks.net/Downloads/Downloads_WFD.asp"
    ]
   },
   "MS": {
@@ -313,27 +298,12 @@
    ]
   },
   "MO": {
-   "ok": true,
-   "rows": 90,
-   "sample": [
-    {
-     "company": "TelaForce, LLC",
-     "notice_date": "01/19/2026",
-     "location": "Kansas City",
-     "jobs": 104
-    },
-    {
-     "company": "Greenbrier Manufacturing",
-     "notice_date": "01/22/2026",
-     "location": "Kennett",
-     "jobs": 94
-    },
-    {
-     "company": "National Aviation Services (NAS)",
-     "notice_date": "01/31/2026",
-     "location": "St. Louis (city)",
-     "jobs": 48
-    }
+   "ok": false,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2026",
+   "where": [
+    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
+    "    raise HTTPError(http_error_msg, response=self)",
+    "requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2026"
    ]
   },
   "WV": {
@@ -463,25 +433,25 @@
   },
   "TX": {
    "ok": true,
-   "rows": 2367,
+   "rows": 2421,
    "sample": [
     {
-     "company": "JPMorgan Chase & Co.",
-     "notice_date": "2026-06-23",
-     "location": "Plano",
-     "jobs": 244
+     "company": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+     "notice_date": "2026-12-08",
+     "location": "Egypt",
+     "jobs": 53
     },
     {
-     "company": "KUEHNE + NAGEL (KN) 2026",
-     "notice_date": "2026-06-16",
-     "location": "Lewisville",
-     "jobs": 90
+     "company": "ExpressPoint Technology Services, Inc.",
+     "notice_date": "2026-12-04",
+     "location": "El Paso",
+     "jobs": 27
     },
     {
-     "company": "Fortrex (John Soules Foods, Inc.)",
-     "notice_date": "2026-06-12",
-     "location": "Tyler",
-     "jobs": 85
+     "company": "CPC Special Logistics West, LLC",
+     "notice_date": "2026-11-23",
+     "location": "Waxahachie",
+     "jobs": 153
     }
    ]
   }
@@ -607,12 +577,12 @@
    ]
   ],
   "MI_sample": {
-   "Id": "62f39d52-2e48-48b2-bdb9-9e3fce32b76b",
+   "Id": "983a01fc-1cb8-4566-855b-8a387899c6ae",
    "Language": "en",
-   "Path": "/sitecore/content/Websites/leo/Home/bureaus-agencies/wd/data-public-notices/Warn Notices/SearchData/2026/11/20/13/47/Autokiniton-Euclid-Manufacturing",
-   "Url": "/leo/bureaus-agencies/wd/data-public-notices/warn-notices/searchdata/2026/11/20/13/47/autokiniton-euclid-manufacturing",
+   "Path": "/sitecore/content/Websites/leo/Home/bureaus-agencies/wd/data-public-notices/Warn Notices/SearchData/2026/12/10/15/51/Eurofins-Professional-Scientific-Services-Midwest",
+   "Url": "/leo/bureaus-agencies/wd/data-public-notices/warn-notices/searchdata/2026/12/10/15/51/eurofins-professional-scientific-services-midwest",
    "Name": "None",
-   "Html": "<div class=\"com-wrapper search-results__section\"><div class=\"p-1\">\r\n<div class=\"row\">\r\n    <div class=\"col-12 col-md-12 col-lg-12\">\r\n        <div class=\"search-results__section-content\">\r\n            <div><a class=\"content-title-link\" href=\"\" target=\"_blank\" rel=\"noopener noreferrer\"></a></div>\r\n            <div><h3>AUTOKINITON (Euclid Manufacturing Co.)</h3>\n<ul class=\"disc\">\n    <li><strong>Site address: </strong>1500 Euclid Ave., Detroit, MI 48211</li>\n    <li><strong>County:</strong> Wayne</li>\n    <li><strong>Type of company action:</strong> Facility closure</li>\n    <li><strong>Reason for company action: </strong>Not reported</li>\n    <li><strong>First layoff date:</strong> 1/18/2027</li>\n    <li><strong>Closure date:</strong> Not reported</li>\n    <li><strong>Number of jobs impacted:</strong> 136</li>\n</ul></div>\r\n            <div>\r\n                \r\n                                    Closure\r\n                                \r\n                                    2026\r\n                                \r\n                                    Wayne\r\n                                \r\n            </div>\r\n        </div>\r\n    </div>\r\n</div>\r\n</div></div>"
+   "Html": "<div class=\"com-wrapper search-results__section\"><div class=\"p-1\">\r\n<div class=\"row\">\r\n    <div class=\"col-12 col-md-12 col-lg-12\">\r\n        <div class=\"search-results__section-content\">\r\n            <div><a class=\"content-title-link\" href=\"\" target=\"_blank\" rel=\"noopener noreferrer\"></a></div>\r\n            <div><h3>Eurofins Professional Scientific Services Midwest, LLC</h3>\n<ul>\n    <li><strong>Site address: </strong>333 Portage St. #300, Kalamazoo, MI 49007</li>\n    <li><strong>County:</strong> Kalamazoo</li>\n    <li><strong>Type of company action:</strong> Permanent layoff</li>\n    <li><strong>Reason for company action: </strong>Not reported</li>\n    <li><strong>First layoff date:</strong> 2/4/2027</li>\n    <li><strong>Number of jobs impacted:</strong> 71</li>\n</ul></div>\r\n            <div>\r\n                \r\n                                    Layoff\r\n                                \r\n                                    2026\r\n                                \r\n                                    Kalamazoo\r\n                                \r\n            </div>\r\n        </div>\r\n    </div>\r\n</div>\r\n</div></div>"
   },
   "GA_v2": {
    "status": 200,
@@ -658,7 +628,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'f527f69e89', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'fd30076e86', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
@@ -990,100 +960,6 @@
      "",
      "",
      ""
-    ]
-   ],
-   [
-    [
-     "SafeSource Direct, L.L.C. \u2013 MMF PPE Manufacturing Facility",
-     "8/22/25",
-     "10/21/25",
-     "87",
-     "PPE Manufacturing (Man-Made Fiber)"
-    ],
-    [
-     "SafeSource Direct, L.L.C. \u2013 MMF Facility (Second WARN)",
-     "9/16/25",
-     "11/25/25",
-     "56",
-     "PPE Manufacturing (Man-Made Fiber)"
-    ],
-    [
-     "SafeSource Direct, L.L.C. \u2013 Nitrile Plant Facility",
-     "8/22/25",
-     "10/21/25",
-     "454",
-     "PPE / Chemical Manufacturing"
-    ],
-    [
-     "Ensco Offshore LLC \u2013 DS-18 Drilling Rig",
-     "12/5/25",
-     "2/10/26",
-     "75",
-     "Offshore Oil & Gas Drilling"
-    ],
-    [
-     "The Service Companies, Inc. (Full Service Systems Corp.) \u2013 Horseshoe Bossier City",
-     "12/2/25",
-     "2/1/26",
-     "76",
-     "Hospitality / Facilities Services"
-    ],
-    [
-     "General Dynamics Information Technology (GDIT)",
-     "Not specified",
-     "11/14/25",
-     "103",
-     "IT Services / Federal Contracting"
-    ]
-   ],
-   [
-    [
-     "Company Name",
-     "Address",
-     "Notice Date",
-     "Layoff Date",
-     "Employees Affected",
-     "Industry"
-    ],
-    [
-     "Sodexo, SDH Services East, LLC",
-     "4801 Ambassador Caffery Parkway 4600 Ambassador Caffery Parkway Lafayette, LA 70506",
-     "10/22/26",
-     "12/31/26",
-     "189",
-     "Food Services"
-    ],
-    [
-     "Sodexo, SDH Services East, LLC",
-     "309 Jackson Street Monroe, LA 71201",
-     "10/28/26",
-     "12/31/26",
-     "89",
-     "Food Services"
-    ],
-    [
-     "Hurwitz Mintz Furniture Company",
-     "1751 Airline Drive Metairie, LA 70001",
-     "10/31/26",
-     "12/31/26",
-     "53",
-     "Retail"
-    ],
-    [
-     "New Dairy Texas, LLC",
-     "1308 Bertrand Drive Lafayette, LA 70506",
-     "11/10/26",
-     "1/9/27",
-     "149",
-     "Food Manufacturing"
-    ],
-    [
-     "Sysco Acadiana",
-     "113 Kol Dr. Broussard, LA 70518",
-     "11/10/26",
-     "2/28/27",
-     "112",
-     "Food Service Delivery"
     ]
    ],
    [
@@ -1744,6 +1620,18 @@
    ],
    [
     [
+     "Received Date",
+     "Effective Date",
+     "Type (Layoff, Closure)",
+     "Affected Total",
+     "Employer",
+     "City",
+     "County",
+     "Notification (WARN, Non- WARN)"
+    ]
+   ],
+   [
+    [
      "Cygnus Home Service, LLC (dba Yelloh)",
      "Nationwide",
      "9/23/2024 11/22/2024",
@@ -1861,31 +1749,6 @@
      "CITY NAME"
     ],
     4
-   ]
-  ],
-  "LA_pdfs": [
-   [
-    "WarnNotices2025.pdf",
-    [
-     "Company Name",
-     "Notice Date",
-     "Layoff Date",
-     "Employees Affected",
-     "Industry"
-    ],
-    25
-   ],
-   [
-    "WarnNotices2026.pdf",
-    [
-     "Company Name",
-     "Address",
-     "Notice Date",
-     "Layoff Date",
-     "Employees Affected",
-     "Industry"
-    ],
-    21
    ]
   ],
   "MS_pdfs": [
@@ -2158,6 +2021,18 @@
      "1",
      ""
     ]
+   ],
+   [
+    [
+     "Received Date",
+     "Effective Date",
+     "Type (Layoff, Closure)",
+     "Affected Total",
+     "Employer",
+     "City",
+     "County",
+     "Notification (WARN, Non- WARN)"
+    ]
    ]
   ],
   "MN_pdfs": [
@@ -2333,11 +2208,21 @@
   "NV_pdfs": [
    [
     "WARN_and_NonWARN_Master_w_Logo_2026.pdf",
-    "HTTPError: 502 Server Error: Bad Gateway for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2026.pdf"
+    [
+     "Received Date",
+     "Effective Date",
+     "Type (Layoff, Closure)",
+     "Affected Total",
+     "Employer",
+     "City",
+     "County",
+     "Notification (WARN, Non- WARN)"
+    ],
+    0
    ],
    [
     "WARN_and_NonWARN_Master_w_Logo_2025.pdf",
-    "HTTPError: 502 Server Error: Bad Gateway for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2025.pdf"
+    "ReadTimeout: HTTPSConnectionPool(host='detr.nv.gov', port=443): Read timed out. (read timeout=60)"
    ]
   ],
   "ND_pdfs": [
@@ -2581,24 +2466,24 @@
   },
   "TX_sample": [
    {
-    "notice_date": "2026-06-23T00:00:00.000",
-    "job_site_name": "JPMorgan Chase & Co.",
-    "county_name": "Collin",
-    "wda_name": "North Central Texas WDA",
-    "total_layoff_number": "244",
-    "layoff_date": "2026-08-21T00:00:00.000",
-    "wfdd_received_date": "2026-06-23T00:00:00.000",
-    "city_name": "Plano"
+    "notice_date": "2026-12-08T00:00:00.000",
+    "job_site_name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+    "county_name": "Wharton",
+    "wda_name": "Gulf Coast WDA",
+    "total_layoff_number": "53",
+    "layoff_date": "2026-12-31T00:00:00.000",
+    "wfdd_received_date": "2026-12-09T00:00:00.000",
+    "city_name": "Egypt"
    },
    {
-    "notice_date": "2026-06-16T00:00:00.000",
-    "job_site_name": "KUEHNE + NAGEL (KN) 2026",
-    "county_name": "Denton",
-    "wda_name": "North Central Texas WDA",
-    "total_layoff_number": "90",
-    "layoff_date": "2026-06-29T00:00:00.000",
-    "wfdd_received_date": "2026-06-16T00:00:00.000",
-    "city_name": "Lewisville"
+    "notice_date": "2026-12-04T00:00:00.000",
+    "job_site_name": "ExpressPoint Technology Services, Inc.",
+    "county_name": "El Paso",
+    "wda_name": "Borderplexjobs WDA",
+    "total_layoff_number": "27",
+    "layoff_date": "2027-02-08T00:00:00.000",
+    "wfdd_received_date": "2026-12-07T00:00:00.000",
+    "city_name": "El Paso"
    }
   ]
  }
