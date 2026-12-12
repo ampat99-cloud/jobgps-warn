@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T04:13:23.556775+00:00",
+ "updated_at": "2026-12-12T03:51:59.429427+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -19,16 +19,16 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 61,
-   "latest_notice": "2026-12-02",
+   "rows": 25,
+   "latest_notice": "2026-09-15",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1501,
+   "rows": 1499,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "2026-12-11 03:55:49,560 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-12 03:43:14,117 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-08 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -62,7 +62,7 @@
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 95,
+   "rows": 94,
    "latest_notice": "2026-12-02",
    "status": "ok",
    "read_by": "direct reader"
@@ -113,8 +113,7 @@
    "rows": 24,
    "latest_notice": "2026-11-10",
    "status": "ok",
-   "error": "Traceback (most recent call last): | ModuleNotFoundError: No module named 'camelot'",
-   "read_by": "kept from 2026-12-10 (state site did not answer today: state list could not be read)"
+   "read_by": "direct reader"
   },
   "MA": {
    "rows": 62,
@@ -123,20 +122,20 @@
    "read_by": "direct reader"
   },
   "MD": {
-   "rows": 154,
+   "rows": 151,
    "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "direct reader"
   },
   "ME": {
-   "rows": 8,
+   "rows": 7,
    "latest_notice": "2026-10-12",
    "status": "ok",
    "read_by": "cleaner"
   },
   "MI": {
-   "rows": 69,
-   "latest_notice": "2026-12-10",
+   "rows": 70,
+   "latest_notice": "2026-12-11",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -150,11 +149,11 @@
    "rows": 46,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-11 04:05:32,016 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-12 03:45:31,609 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
-   "rows": 17,
+   "rows": 16,
    "latest_notice": "2026-07-21",
    "status": "ok",
    "read_by": "direct reader"
@@ -166,7 +165,7 @@
    "read_by": "cleaner"
   },
   "NC": {
-   "rows": 46,
+   "rows": 45,
    "latest_notice": "2026-03-24",
    "status": "ok",
    "read_by": "direct reader"
@@ -210,8 +209,8 @@
    "read_by": "cleaner"
   },
   "OH": {
-   "rows": 91,
-   "latest_notice": "2026-12-05",
+   "rows": 92,
+   "latest_notice": "2026-12-10",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -240,10 +239,10 @@
    "read_by": "direct reader"
   },
   "SC": {
-   "rows": 48,
+   "rows": 32,
    "latest_notice": "2026-12-31",
    "status": "ok",
-   "read_by": "cleaner"
+   "read_by": "raw columns"
   },
   "SD": {
    "rows": 4,
@@ -255,11 +254,11 @@
    "rows": 62,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-11 04:06:51,229 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
    "read_by": "kept from 2026-12-08 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
-   "rows": 142,
+   "rows": 141,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
@@ -289,7 +288,7 @@
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 888,
+   "rows": 899,
    "latest_notice": "2026-12-09",
    "status": "ok",
    "read_by": "cleaner"
