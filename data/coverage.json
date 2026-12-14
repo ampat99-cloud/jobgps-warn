@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T02:30:22.179723+00:00",
+ "updated_at": "2026-12-14T02:32:24.179343+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -28,7 +28,7 @@
    "rows": 1495,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "2026-12-13 02:19:43,525 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-14 02:16:35,729 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-08 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -125,10 +125,11 @@
    "rows": 151,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "read_by": "direct reader"
+   "error": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py:2586: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.dllr.state.md.us'. Adding certificate verification is strongly advised. See: https://urllib3future.readthedocs.io/en/latest/advanced-usage.html#tls-warnings | Traceback (most recent call last): | FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.warn-scraper/cache/md/warn2025.shtml.html'",
+   "read_by": "kept from 2026-12-13 (state site did not answer today: no data from the state site)"
   },
   "ME": {
-   "rows": 7,
+   "rows": 8,
    "latest_notice": "2026-10-12",
    "status": "ok",
    "read_by": "cleaner"
@@ -149,7 +150,7 @@
    "rows": 46,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-13 02:24:08,637 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-14 02:26:04,338 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
@@ -251,14 +252,13 @@
    "read_by": "cleaner"
   },
   "TN": {
-   "rows": 60,
-   "latest_notice": "2026-12-08",
+   "rows": 61,
+   "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "read_by": "kept from 2026-12-08 (state site did not answer today: state site refuses automated reading today (403))"
+   "read_by": "cleaner"
   },
   "TX": {
-   "rows": 141,
+   "rows": 140,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
@@ -282,8 +282,8 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 195,
-   "latest_notice": "2027-02-06",
+   "rows": 196,
+   "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
   },
