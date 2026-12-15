@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T02:32:24.179343+00:00",
+ "updated_at": "2026-12-15T08:06:38.316122+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -19,8 +19,8 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 61,
-   "latest_notice": "2026-12-02",
+   "rows": 25,
+   "latest_notice": "2026-09-15",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -28,7 +28,7 @@
    "rows": 1495,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "2026-12-14 02:16:35,729 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-15 07:57:03,302 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-08 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -125,12 +125,11 @@
    "rows": 151,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py:2586: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.dllr.state.md.us'. Adding certificate verification is strongly advised. See: https://urllib3future.readthedocs.io/en/latest/advanced-usage.html#tls-warnings | Traceback (most recent call last): | FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.warn-scraper/cache/md/warn2025.shtml.html'",
-   "read_by": "kept from 2026-12-13 (state site did not answer today: no data from the state site)"
+   "read_by": "direct reader"
   },
   "ME": {
-   "rows": 8,
-   "latest_notice": "2026-10-12",
+   "rows": 7,
+   "latest_notice": "2026-09-09",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -150,14 +149,15 @@
    "rows": 46,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-14 02:26:04,338 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-15 08:00:52,555 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
    "rows": 16,
    "latest_notice": "2026-07-21",
    "status": "ok",
-   "read_by": "direct reader"
+   "error": "Traceback (most recent call last): | ModuleNotFoundError: No module named 'camelot'",
+   "read_by": "kept from 2026-12-14 (state site did not answer today: no data from the state site)"
   },
   "MT": {
    "rows": 5,
@@ -178,8 +178,8 @@
    "read_by": "direct reader"
   },
   "NE": {
-   "rows": 10,
-   "latest_notice": "2026-11-04",
+   "rows": 11,
+   "latest_notice": "2026-12-04",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -255,7 +255,8 @@
    "rows": 61,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "read_by": "cleaner"
+   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
    "rows": 140,
@@ -270,8 +271,8 @@
    "read_by": "cleaner"
   },
   "VA": {
-   "rows": 74,
-   "latest_notice": "2026-12-02",
+   "rows": 77,
+   "latest_notice": "2026-12-11",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -288,7 +289,7 @@
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 899,
+   "rows": 898,
    "latest_notice": "2026-12-09",
    "status": "ok",
    "read_by": "cleaner"

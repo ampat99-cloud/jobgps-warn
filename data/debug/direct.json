@@ -49,9 +49,28 @@
    ]
   },
   "MD": {
-   "ok": false,
-   "rows": 0,
-   "sample": []
+   "ok": true,
+   "rows": 270,
+   "sample": [
+    {
+     "company": "The Catalight Foundation",
+     "notice_date": "12/01/2026",
+     "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
+     "jobs": 1
+    },
+    {
+     "company": "Enterprise Community Partners, Inc.",
+     "notice_date": "12/03/2026",
+     "location": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
+     "jobs": 292
+    },
+    {
+     "company": "Firaxis Games, Inc.",
+     "notice_date": "11/17/2026",
+     "location": "10 Loveton Circle Sparks, MD 21152",
+     "jobs": 37
+    }
+   ]
   },
   "DC": {
    "ok": true,
@@ -246,28 +265,9 @@
    ]
   },
   "MS": {
-   "ok": true,
-   "rows": 42,
-   "sample": [
-    {
-     "company": "Conduent Commercial Solutions, LLC",
-     "notice_date": "6/29/26",
-     "location": "Remote \u2013 Statewide",
-     "jobs": 35
-    },
-    {
-     "company": "Morrison Healthcare",
-     "notice_date": "7/21/26",
-     "location": "Pascagoula and Ocean Springs",
-     "jobs": 86
-    },
-    {
-     "company": "Hood Industries",
-     "notice_date": "7/6/26",
-     "location": "Wiggins",
-     "jobs": 259
-    }
-   ]
+   "ok": false,
+   "rows": 0,
+   "sample": []
   },
   "ID": {
    "ok": true,
@@ -453,10 +453,6 @@
   }
  },
  "notes": {
-  "MD_notes": [
-   "https://www.labor.maryland.gov/employment/warn.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn.shtml",
-   "https://www.labor.maryland.gov/employment/warn2025.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2025.shtml"
-  ],
   "RI_headers": [
    [
     "WARN Date",
@@ -586,7 +582,7 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 118573,
+   "len": 118350,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
@@ -628,7 +624,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '99b4412787', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '4f471b2060', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
@@ -1054,206 +1050,6 @@
      "2/28/27",
      "112",
      "Food Service Delivery"
-    ]
-   ],
-   [
-    [
-     "irreparable"
-    ],
-    [
-     "facility damage."
-    ],
-    [
-     "Types of Notices",
-     "Notices Received",
-     "Number Affected"
-    ],
-    [
-     "WARN",
-     "3",
-     "345"
-    ],
-    [
-     "NON-WARN",
-     "1",
-     "35"
-    ],
-    [
-     "TOTAL",
-     "4",
-     "380"
-    ]
-   ],
-   [
-    [
-     "Reason / Comments"
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "Types of Notices Received",
-     "",
-     "",
-     "# Of Notices Received",
-     "",
-     "",
-     "# Affected",
-     ""
-    ],
-    [
-     "# WARN Notices Received",
-     "",
-     "",
-     "2",
-     "",
-     "",
-     "178",
-     "",
-     ""
-    ],
-    [
-     "#NON-WARN Notices Received",
-     "",
-     "",
-     "1",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "TOTAL",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "178",
-     "",
-     ""
-    ]
-   ],
-   [
-    [
-     "Reason \u2013"
-    ],
-    [
-     "Comments"
-    ],
-    [
-     "Types of Notices",
-     "Notices Received",
-     "Number Affected"
-    ],
-    [
-     "WARN",
-     "6",
-     "1,123"
-    ],
-    [
-     "NON-WARN",
-     "0",
-     ""
-    ],
-    [
-     "TOTAL",
-     "6",
-     "1,123"
-    ]
-   ],
-   [
-    [
-     "RR-MS-"
-    ],
-    [
-     "2025-0016"
-    ],
-    [
-     "Types of Notices",
-     "Notices Received",
-     "Number Affected"
-    ],
-    [
-     "WARN",
-     "4",
-     "588"
-    ],
-    [
-     "NON-WARN",
-     "3",
-     "105"
-    ],
-    [
-     "TOTAL",
-     "7",
-     "693"
-    ]
-   ],
-   [
-    [
-     "Date of"
-    ],
-    [
-     "Action"
-    ],
-    [
-     "Types of Notices",
-     "Number Of Notices Received",
-     "Number Affected"
-    ],
-    [
-     "WARN Notices",
-     "6",
-     "851"
-    ],
-    [
-     "NON-WARN Notices",
-     "1",
-     "69"
-    ],
-    [
-     "TOTAL",
-     "7",
-     "920"
-    ]
-   ],
-   [
-    [
-     "Types of Notices",
-     "Number Of Notices Received",
-     "Number Affected"
-    ],
-    [
-     "WARN Notices",
-     "2",
-     "163"
-    ],
-    [
-     "NON-WARN Notices",
-     "5",
-     "233"
-    ],
-    [
-     "TOTAL",
-     "7",
-     "396"
-    ],
-    [
-     "Number Of Notices"
-    ],
-    [
-     "Received"
     ]
    ],
    [
@@ -1870,131 +1666,7 @@
     21
    ]
   ],
-  "MS_pdfs": [
-   [
-    "warn-py2026-qtr-1-jul-sep-2026.pdf",
-    [
-     "Date of Notice",
-     "Company Name",
-     "City",
-     "County",
-     "Workforce Area",
-     "Event Number",
-     "NAICS CODE & Description",
-     "Type of Action",
-     "Number Affected",
-     "Date of Action",
-     "Reason \u2013 Comments"
-    ],
-    7
-   ],
-   [
-    "warn-py2025-qtr-2-oct-dec-2025.pdf",
-    [
-     "Date of Notice",
-     "Company Name (City) (County) (Zip)",
-     "Workforce Area",
-     "Event Number",
-     "",
-     "",
-     "",
-     "Type of Action # Affected",
-     "Date of Action",
-     "Reason / Comments"
-    ],
-    4
-   ],
-   [
-    "warn-py2025-qtr-4-apr-jun-2026.pdf",
-    [
-     "Date of Notice",
-     "Company Name",
-     "",
-     "",
-     "City",
-     "County",
-     "Workforce Area",
-     "Event Number",
-     "NAICS CODE & Description",
-     "",
-     "",
-     "Type of Action",
-     "Number Affected",
-     "Date of Action",
-     "Reason \u2013 Comments",
-     "",
-     ""
-    ],
-    9
-   ],
-   [
-    "warn-py2025-qtr-3-jan-mar-2026.pdf",
-    [
-     "Date of Notice",
-     "Company Name",
-     "City",
-     "County",
-     "Workforce Area",
-     "Event Number",
-     "NAICS CODE & Description",
-     "",
-     "",
-     "Type of Action",
-     "Number Affected",
-     "Date of Action",
-     "Reason \u2013 Comments",
-     "",
-     ""
-    ],
-    11
-   ],
-   [
-    "warn-py2025-qtr-1-jul-sep-2025.pdf",
-    [
-     "Date of Notice",
-     "Company Name (City) (County)",
-     "Workforce Area",
-     "Event Number",
-     "NAICS CODE \u2013 Description",
-     "Type of Action",
-     "Number Affected",
-     "Date of Action",
-     "Reason / Comments"
-    ],
-    11
-   ],
-   [
-    "warn-py2024-q4-warn-apr2025-jun2025.pdf",
-    [
-     "",
-     "Date of",
-     "",
-     "",
-     "Company Name",
-     "",
-     "",
-     "Workforce",
-     "",
-     "",
-     "Event",
-     "",
-     "",
-     "NAICS CODE \u2013",
-     "",
-     "",
-     "Type of",
-     "",
-     "",
-     "Number",
-     "",
-     "",
-     "Date of",
-     "",
-     "Reason / Comments"
-    ],
-    1
-   ]
-  ],
+  "MS_pdfs": [],
   "ID_pdfs": [
    [
     "Idaho-WARN-Notices.pdf",
