@@ -26,8 +26,14 @@
   },
   "FL": {
    "ok": true,
-   "rows": 496,
+   "rows": 497,
    "sample": [
+    {
+     "company": "Stryker Employment Company, LLC",
+     "notice_date": "12-16-26",
+     "location": "5307 Great Oak Drive LAKELAND, FL, 33815",
+     "jobs": 8
+    },
     {
      "company": "Pella\u2019s CWS-SF LLC",
      "notice_date": "12-04-26",
@@ -39,12 +45,6 @@
      "notice_date": "12-01-26",
      "location": "831 North Federal Highway HALLANDALE, FL, 33009",
      "jobs": 256
-    },
-    {
-     "company": "Sea Pines Rehabilitation Hospital",
-     "notice_date": "11-30-26",
-     "location": "101 East Florida Avenue MELBOURNE, FL, 32901",
-     "jobs": 316
     }
    ]
   },
@@ -170,8 +170,14 @@
   },
   "GA": {
    "ok": true,
-   "rows": 295,
+   "rows": 296,
    "sample": [
+    {
+     "company": "The Catalight Foundation",
+     "notice_date": "December 16, 2026",
+     "location": "",
+     "jobs": 1
+    },
     {
      "company": "Flock",
      "notice_date": "December 2, 2026",
@@ -183,12 +189,6 @@
      "notice_date": "November 17, 2026",
      "location": "",
      "jobs": 82
-    },
-    {
-     "company": "Thompson Hotel",
-     "notice_date": "November 16, 2026",
-     "location": "",
-     "jobs": 140
     }
    ]
   },
@@ -582,7 +582,7 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 118353,
+   "len": 118362,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
@@ -597,7 +597,7 @@
     "{\"code\":\"rest_forbidden\",\"message\":\"You are not allowed to view this content.\",\"data\":{\"status\":403}}"
    ],
    "rest_rows": 0,
-   "datatables_rows": 295
+   "datatables_rows": 296
   },
   "GA_cfg": {
    "keys": [
@@ -624,13 +624,13 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '391efa83e1', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '65cc92f5a6', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
   "GA_response_head": [
    200,
-   "{\"draw\":1,\"recordsTotal\":295,\"recordsFiltered\":295,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92310\\/\\\">GA202600031<\\/a>\",\"1\":\"Flock\",\"2\":\"December 2, 2026\",\"3\":\"391\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92310,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":33.8439101000000022168023861013352870941162109375,\"long\":-84.427585300000004053799784742295742034912109375,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92310\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a data-gv-export-labe",
+   "{\"draw\":1,\"recordsTotal\":296,\"recordsFiltered\":296,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\\\">GA202600033<\\/a>\",\"1\":\"The Catalight Foundation\",\"2\":\"December 16, 2026\",\"3\":\"1\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92686,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":37.9286211000000008652932592667639255523681640625,\"long\":-122.021096099999994066820363514125347137451171875,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a ",
    [
     "action",
     "view_id",
