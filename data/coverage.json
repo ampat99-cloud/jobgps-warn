@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T20:23:58.761830+00:00",
+ "updated_at": "2026-12-17T17:17:25.830781+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -12,24 +12,24 @@
    "rows": 35,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "read_by": "cleaner"
+   "error": "urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='workforce.alabama.gov', port=443): Read timed out. (read timeout=30) | Traceback (most recent call last): | niquests.exceptions.ReadTimeout: HTTPSConnectionPool(host='workforce.alabama.gov', port=443): Read timed out. (read timeout=30)",
+   "read_by": "kept from 2026-12-16 (state site did not answer today: no data from the state site)"
   },
   "AR": {
    "rows": 0,
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 61,
-   "latest_notice": "2026-12-02",
+   "rows": 25,
+   "latest_notice": "2026-09-15",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1492,
-   "latest_notice": "2026-12-03",
+   "rows": 1539,
+   "latest_notice": "2026-12-14",
    "status": "ok",
-   "error": "2026-12-16 20:07:24,364 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-08 (state site did not answer today: no data from the state site)"
+   "read_by": "cleaner"
   },
   "CO": {
    "rows": 60,
@@ -56,13 +56,13 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 252,
+   "rows": 251,
    "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 90,
+   "rows": 89,
    "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "direct reader"
@@ -128,14 +128,14 @@
    "read_by": "direct reader"
   },
   "ME": {
-   "rows": 7,
+   "rows": 6,
    "latest_notice": "2026-09-09",
    "status": "ok",
    "read_by": "cleaner"
   },
   "MI": {
-   "rows": 70,
-   "latest_notice": "2026-12-11",
+   "rows": 71,
+   "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -146,11 +146,10 @@
    "read_by": "direct reader"
   },
   "MO": {
-   "rows": 46,
+   "rows": 45,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-16 20:17:20,039 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
+   "read_by": "kept from 2026-12-10 (state site did not answer today: no notices in the last 400 days)"
   },
   "MS": {
    "rows": 16,
@@ -163,7 +162,8 @@
    "rows": 5,
    "latest_notice": "2026-11-05",
    "status": "ok",
-   "read_by": "cleaner"
+   "error": "urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='wsd.dli.mt.gov', port=443): Max retries exceeded with url: /wioa/related-links/warn-notice-page (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78e5121cb290>, 'Connection to wsd.dli.mt.gov timed out. (connect timeout=120)')) | Traceback (most recent call last): | requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='wsd.dli.mt.gov', port=443): Max retries exceeded with url: /wioa/related-links/warn-notice-page (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78e5121c",
+   "read_by": "kept from 2026-12-16 (state site did not answer today: no data from the state site)"
   },
   "NC": {
    "rows": 45,
@@ -181,7 +181,8 @@
    "rows": 11,
    "latest_notice": "2026-12-04",
    "status": "ok",
-   "read_by": "cleaner"
+   "error": "urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='dol.nebraska.gov', port=443): Max retries exceeded with url: /ReemploymentServices/LayoffServices/LayoffsAndDownsizingWARN (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x78612bbba990>, 'Connection to dol.nebraska.gov timed out. (connect timeout=120)')) | Traceback (most recent call last): | requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='dol.nebraska.gov', port=443): Max retries exceeded with url: /ReemploymentServices/LayoffServices/LayoffsAndDownsizingWARN (Caused by ConnectTimeoutError(",
+   "read_by": "kept from 2026-12-16 (state site did not answer today: no data from the state site)"
   },
   "NH": {
    "rows": 0,
@@ -204,8 +205,8 @@
    "status": "state site blocks data-centre servers (403); JobGPS reads it in the user's browser instead"
   },
   "NY": {
-   "rows": 244,
-   "latest_notice": "2026-11-06",
+   "rows": 245,
+   "latest_notice": "2026-11-30",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -255,7 +256,7 @@
    "rows": 61,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "2026-12-16 20:18:39,448 - retry.api - ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-17 17:12:19,622 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
@@ -271,8 +272,8 @@
    "read_by": "cleaner"
   },
   "VA": {
-   "rows": 78,
-   "latest_notice": "2026-12-11",
+   "rows": 79,
+   "latest_notice": "2026-12-15",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -289,10 +290,10 @@
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 898,
-   "latest_notice": "2026-12-09",
+   "rows": 920,
+   "latest_notice": "2026-12-16",
    "status": "ok",
-   "read_by": "cleaner"
+   "read_by": "raw columns"
   },
   "WV": {
    "rows": 10,
