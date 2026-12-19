@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:40:52.032356+00:00",
+ "updated_at": "2026-12-19T16:04:40.299214+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -12,24 +12,24 @@
    "rows": 35,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "read_by": "cleaner"
+   "error": "Traceback (most recent call last): | AssertionError",
+   "read_by": "kept from 2026-12-18 (state site did not answer today: no data from the state site)"
   },
   "AR": {
    "rows": 0,
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 25,
-   "latest_notice": "2026-09-15",
+   "rows": 61,
+   "latest_notice": "2026-12-18",
    "status": "ok",
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1503,
-   "latest_notice": "2026-12-14",
+   "rows": 1531,
+   "latest_notice": "2026-12-16",
    "status": "ok",
-   "error": "2026-12-18 16:29:44,687 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-17 (state site did not answer today: no data from the state site)"
+   "read_by": "raw columns"
   },
   "CO": {
    "rows": 60,
@@ -62,8 +62,8 @@
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 89,
-   "latest_notice": "2026-12-16",
+   "rows": 91,
+   "latest_notice": "2026-12-17",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -92,7 +92,7 @@
    "read_by": "cleaner"
   },
   "IN": {
-   "rows": 37,
+   "rows": 36,
    "latest_notice": "2026-11-12",
    "status": "ok",
    "read_by": "cleaner"
@@ -125,10 +125,11 @@
    "rows": 147,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "read_by": "direct reader"
+   "error": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py:2586: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.dllr.state.md.us'. Adding certificate verification is strongly advised. See: https://urllib3future.readthedocs.io/en/latest/advanced-usage.html#tls-warnings | Traceback (most recent call last): | AssertionError",
+   "read_by": "kept from 2026-12-18 (state site did not answer today: no data from the state site)"
   },
   "ME": {
-   "rows": 6,
+   "rows": 7,
    "latest_notice": "2026-09-09",
    "status": "ok",
    "read_by": "cleaner"
@@ -146,11 +147,10 @@
    "read_by": "direct reader"
   },
   "MO": {
-   "rows": 45,
+   "rows": 44,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-18 16:34:25,015 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
+   "read_by": "kept from 2026-12-10 (state site did not answer today: no notices in the last 400 days)"
   },
   "MS": {
    "rows": 16,
@@ -163,7 +163,8 @@
    "rows": 5,
    "latest_notice": "2026-11-05",
    "status": "ok",
-   "read_by": "cleaner"
+   "error": "urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='wsd.dli.mt.gov', port=443): Max retries exceeded with url: /wioa/related-links/warn-notice-page (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f8d011abd90>, 'Connection to wsd.dli.mt.gov timed out. (connect timeout=120)')) | Traceback (most recent call last): | requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='wsd.dli.mt.gov', port=443): Max retries exceeded with url: /wioa/related-links/warn-notice-page (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f8d011a",
+   "read_by": "kept from 2026-12-18 (state site did not answer today: no data from the state site)"
   },
   "NC": {
    "rows": 45,
@@ -222,7 +223,7 @@
    "read_by": "cleaner"
   },
   "OR": {
-   "rows": 97,
+   "rows": 93,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "cleaner"
@@ -255,7 +256,7 @@
    "rows": 61,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "2026-12-19 15:59:01,975 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
@@ -283,13 +284,13 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 193,
+   "rows": 194,
    "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 920,
+   "rows": 919,
    "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "raw columns"

@@ -49,28 +49,9 @@
    ]
   },
   "MD": {
-   "ok": true,
-   "rows": 270,
-   "sample": [
-    {
-     "company": "The Catalight Foundation",
-     "notice_date": "12/01/2026",
-     "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
-     "jobs": 1
-    },
-    {
-     "company": "Enterprise Community Partners, Inc.",
-     "notice_date": "12/03/2026",
-     "location": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
-     "jobs": 292
-    },
-    {
-     "company": "Firaxis Games, Inc.",
-     "notice_date": "11/17/2026",
-     "location": "10 Loveton Circle Sparks, MD 21152",
-     "jobs": 37
-    }
-   ]
+   "ok": false,
+   "rows": 0,
+   "sample": []
   },
   "DC": {
    "ok": true,
@@ -170,8 +151,14 @@
   },
   "GA": {
    "ok": true,
-   "rows": 296,
+   "rows": 298,
    "sample": [
+    {
+     "company": "SMI Composites LLC",
+     "notice_date": "December 17, 2026",
+     "location": "",
+     "jobs": 68
+    },
     {
      "company": "The Catalight Foundation",
      "notice_date": "December 16, 2026",
@@ -183,12 +170,6 @@
      "notice_date": "December 2, 2026",
      "location": "",
      "jobs": 391
-    },
-    {
-     "company": "KPS Global LLC",
-     "notice_date": "November 17, 2026",
-     "location": "",
-     "jobs": 82
     }
    ]
   },
@@ -295,12 +276,8 @@
   },
   "MO": {
    "ok": false,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2026",
-   "where": [
-    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
-    "    raise HTTPError(http_error_msg, response=self)",
-    "requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2026"
-   ]
+   "rows": 0,
+   "sample": []
   },
   "WV": {
    "ok": true,
@@ -453,6 +430,10 @@
   }
  },
  "notes": {
+  "MD_notes": [
+   "https://www.labor.maryland.gov/employment/warn.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn.shtml",
+   "https://www.labor.maryland.gov/employment/warn2025.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2025.shtml"
+  ],
   "RI_headers": [
    [
     "WARN Date",
@@ -582,7 +563,7 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 118330,
+   "len": 118338,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
@@ -597,7 +578,7 @@
     "{\"code\":\"rest_forbidden\",\"message\":\"You are not allowed to view this content.\",\"data\":{\"status\":403}}"
    ],
    "rest_rows": 0,
-   "datatables_rows": 296
+   "datatables_rows": 298
   },
   "GA_cfg": {
    "keys": [
@@ -624,13 +605,13 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '0023d7ccf6', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '454512aefc', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
   "GA_response_head": [
    200,
-   "{\"draw\":1,\"recordsTotal\":296,\"recordsFiltered\":296,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\\\">GA202600033<\\/a>\",\"1\":\"The Catalight Foundation\",\"2\":\"December 16, 2026\",\"3\":\"1\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92686,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":37.9286211000000008652932592667639255523681640625,\"long\":-122.021096099999994066820363514125347137451171875,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a ",
+   "{\"draw\":1,\"recordsTotal\":298,\"recordsFiltered\":298,\"data\":[[\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92699\\/\\\">GA202600034<\\/a>\",\"SMI Composites LLC\",\"December 17, 2026\",\"68\",\"\"],{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\\\">GA202600033<\\/a>\",\"1\":\"The Catalight Foundation\",\"2\":\"December 16, 2026\",\"3\":\"1\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92686,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":37.9286211000000008652932592667639255523681640625,\"long\":-122.0210960",
    [
     "action",
     "view_id",
