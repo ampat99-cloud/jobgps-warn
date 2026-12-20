@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T16:04:40.299214+00:00",
+ "updated_at": "2026-12-20T16:11:39.033823+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -9,11 +9,10 @@
    "read_by": "cleaner"
   },
   "AL": {
-   "rows": 35,
+   "rows": 34,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-18 (state site did not answer today: no data from the state site)"
+   "read_by": "cleaner"
   },
   "AR": {
    "rows": 0,
@@ -26,13 +25,14 @@
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1531,
+   "rows": 1518,
    "latest_notice": "2026-12-16",
    "status": "ok",
-   "read_by": "raw columns"
+   "error": "2026-12-20 15:55:12,647 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "read_by": "kept from 2026-12-19 (state site did not answer today: no data from the state site)"
   },
   "CO": {
-   "rows": 60,
+   "rows": 59,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
@@ -56,13 +56,13 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 251,
+   "rows": 250,
    "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 91,
+   "rows": 89,
    "latest_notice": "2026-12-17",
    "status": "ok",
    "read_by": "direct reader"
@@ -87,7 +87,7 @@
   },
   "IL": {
    "rows": 120,
-   "latest_notice": "2026-12-15",
+   "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -110,7 +110,7 @@
    "read_by": "cleaner"
   },
   "LA": {
-   "rows": 24,
+   "rows": 23,
    "latest_notice": "2026-11-10",
    "status": "ok",
    "read_by": "direct reader"
@@ -122,11 +122,10 @@
    "read_by": "direct reader"
   },
   "MD": {
-   "rows": 147,
-   "latest_notice": "2026-12-03",
+   "rows": 15,
+   "latest_notice": "2025-12-29",
    "status": "ok",
-   "error": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py:2586: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.dllr.state.md.us'. Adding certificate verification is strongly advised. See: https://urllib3future.readthedocs.io/en/latest/advanced-usage.html#tls-warnings | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-18 (state site did not answer today: no data from the state site)"
+   "read_by": "direct reader"
   },
   "ME": {
    "rows": 7,
@@ -135,13 +134,13 @@
    "read_by": "cleaner"
   },
   "MI": {
-   "rows": 71,
+   "rows": 67,
    "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "direct reader"
   },
   "MN": {
-   "rows": 45,
+   "rows": 44,
    "latest_notice": "2026-12-04",
    "status": "ok",
    "read_by": "direct reader"
@@ -150,7 +149,8 @@
    "rows": 44,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "read_by": "kept from 2026-12-10 (state site did not answer today: no notices in the last 400 days)"
+   "error": "2026-12-20 16:05:17,515 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
    "rows": 16,
@@ -163,8 +163,7 @@
    "rows": 5,
    "latest_notice": "2026-11-05",
    "status": "ok",
-   "error": "urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='wsd.dli.mt.gov', port=443): Max retries exceeded with url: /wioa/related-links/warn-notice-page (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f8d011abd90>, 'Connection to wsd.dli.mt.gov timed out. (connect timeout=120)')) | Traceback (most recent call last): | requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='wsd.dli.mt.gov', port=443): Max retries exceeded with url: /wioa/related-links/warn-notice-page (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f8d011a",
-   "read_by": "kept from 2026-12-18 (state site did not answer today: no data from the state site)"
+   "read_by": "cleaner"
   },
   "NC": {
    "rows": 45,
@@ -189,7 +188,7 @@
    "status": "not published: New Hampshire does not post a WARN list (notices go to NH Employment Security)"
   },
   "NJ": {
-   "rows": 96,
+   "rows": 95,
    "latest_notice": "2027-02-04",
    "status": "ok",
    "read_by": "raw columns"
@@ -241,7 +240,7 @@
    "read_by": "direct reader"
   },
   "SC": {
-   "rows": 49,
+   "rows": 48,
    "latest_notice": "2027-02-09",
    "status": "ok",
    "read_by": "cleaner"
@@ -253,14 +252,14 @@
    "read_by": "cleaner"
   },
   "TN": {
-   "rows": 61,
+   "rows": 60,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "2026-12-19 15:59:01,975 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-20 16:06:36,646 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
-   "rows": 139,
+   "rows": 138,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
@@ -272,7 +271,7 @@
    "read_by": "cleaner"
   },
   "VA": {
-   "rows": 79,
+   "rows": 78,
    "latest_notice": "2026-12-15",
    "status": "ok",
    "read_by": "cleaner"
@@ -284,7 +283,7 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 194,
+   "rows": 191,
    "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
