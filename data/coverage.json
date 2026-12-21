@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:11:39.033823+00:00",
+ "updated_at": "2026-12-21T20:05:44.813801+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -19,8 +19,8 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 61,
-   "latest_notice": "2026-12-18",
+   "rows": 25,
+   "latest_notice": "2026-09-15",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -28,7 +28,7 @@
    "rows": 1518,
    "latest_notice": "2026-12-16",
    "status": "ok",
-   "error": "2026-12-20 15:55:12,647 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-21 19:57:07,930 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-19 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -62,8 +62,8 @@
    "read_by": "direct reader"
   },
   "GA": {
-   "rows": 89,
-   "latest_notice": "2026-12-17",
+   "rows": 88,
+   "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -122,13 +122,13 @@
    "read_by": "direct reader"
   },
   "MD": {
-   "rows": 15,
-   "latest_notice": "2025-12-29",
+   "rows": 128,
+   "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "direct reader"
   },
   "ME": {
-   "rows": 7,
+   "rows": 6,
    "latest_notice": "2026-09-09",
    "status": "ok",
    "read_by": "cleaner"
@@ -149,7 +149,7 @@
    "rows": 44,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-20 16:05:17,515 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-21 19:59:48,502 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
@@ -188,7 +188,7 @@
    "status": "not published: New Hampshire does not post a WARN list (notices go to NH Employment Security)"
   },
   "NJ": {
-   "rows": 95,
+   "rows": 94,
    "latest_notice": "2027-02-04",
    "status": "ok",
    "read_by": "raw columns"
@@ -204,14 +204,14 @@
    "status": "state site blocks data-centre servers (403); JobGPS reads it in the user's browser instead"
   },
   "NY": {
-   "rows": 245,
-   "latest_notice": "2026-11-30",
+   "rows": 246,
+   "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "cleaner"
   },
   "OH": {
-   "rows": 92,
-   "latest_notice": "2026-12-10",
+   "rows": 93,
+   "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -228,7 +228,7 @@
    "read_by": "cleaner"
   },
   "PA": {
-   "rows": 71,
+   "rows": 70,
    "latest_notice": "2027-02-01",
    "status": "ok",
    "read_by": "raw columns"
@@ -255,7 +255,7 @@
    "rows": 60,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "2026-12-20 16:06:36,646 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
@@ -283,14 +283,14 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 191,
+   "rows": 189,
    "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 919,
-   "latest_notice": "2026-12-16",
+   "rows": 930,
+   "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "raw columns"
   },

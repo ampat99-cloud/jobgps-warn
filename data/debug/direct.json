@@ -2,8 +2,14 @@
  "report": {
   "OH": {
    "ok": true,
-   "rows": 173,
+   "rows": 174,
    "sample": [
+    {
+     "company": "Wyandot USA",
+     "notice_date": "12/21/2026",
+     "location": "Marion/Marion",
+     "jobs": 150
+    },
     {
      "company": "Kroger Company",
      "notice_date": "12/10/2026",
@@ -15,12 +21,6 @@
      "notice_date": "12/5/2026",
      "location": "Unknown/Unknown",
      "jobs": 1
-    },
-    {
-     "company": "American Fine Sinter Co, Ltd.",
-     "notice_date": "12/4/2026",
-     "location": "Tiffin/Seneca",
-     "jobs": null
     }
    ]
   },
@@ -50,25 +50,25 @@
   },
   "MD": {
    "ok": true,
-   "rows": 142,
+   "rows": 128,
    "sample": [
     {
-     "company": "Lineage",
-     "notice_date": "1/3/2025",
-     "location": "3946 Federalsburg Highway Federalsburg, MD 21632",
+     "company": "The Catalight Foundation",
+     "notice_date": "12/01/2026",
+     "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
+     "jobs": 1
+    },
+    {
+     "company": "Enterprise Community Partners, Inc.",
+     "notice_date": "12/03/2026",
+     "location": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
+     "jobs": 292
+    },
+    {
+     "company": "Firaxis Games, Inc.",
+     "notice_date": "11/17/2026",
+     "location": "10 Loveton Circle Sparks, MD 21152",
      "jobs": 37
-    },
-    {
-     "company": "Federal Express Corporation",
-     "notice_date": "1/06/2025",
-     "location": "12000 Mexico Farms Rd SE Cumberland, MD 21502",
-     "jobs": 18
-    },
-    {
-     "company": "Fila USA, Inc.",
-     "notice_date": "1/8/2025",
-     "location": "7630 Gambrills Cove Curtis Bay, MD 21226",
-     "jobs": 112
     }
    ]
   },
@@ -170,14 +170,8 @@
   },
   "GA": {
    "ok": true,
-   "rows": 298,
+   "rows": 297,
    "sample": [
-    {
-     "company": "SMI Composites LLC",
-     "notice_date": "December 17, 2026",
-     "location": "",
-     "jobs": 68
-    },
     {
      "company": "The Catalight Foundation",
      "notice_date": "December 16, 2026",
@@ -189,6 +183,12 @@
      "notice_date": "December 2, 2026",
      "location": "",
      "jobs": 391
+    },
+    {
+     "company": "KPS Global LLC",
+     "notice_date": "November 17, 2026",
+     "location": "",
+     "jobs": 82
     }
    ]
   },
@@ -454,7 +454,7 @@
  },
  "notes": {
   "MD_notes": [
-   "https://www.labor.maryland.gov/employment/warn.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn.shtml"
+   "https://www.labor.maryland.gov/employment/warn2025.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2025.shtml"
   ],
   "RI_headers": [
    [
@@ -600,7 +600,7 @@
     "{\"code\":\"rest_forbidden\",\"message\":\"You are not allowed to view this content.\",\"data\":{\"status\":403}}"
    ],
    "rest_rows": 0,
-   "datatables_rows": 298
+   "datatables_rows": 297
   },
   "GA_cfg": {
    "keys": [
@@ -627,13 +627,13 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '8e16983f8b', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'caa2e86579', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
   "GA_response_head": [
    200,
-   "{\"draw\":1,\"recordsTotal\":298,\"recordsFiltered\":298,\"data\":[[\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92699\\/\\\">GA202600034<\\/a>\",\"SMI Composites LLC\",\"December 17, 2026\",\"68\",\"\"],{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\\\">GA202600033<\\/a>\",\"1\":\"The Catalight Foundation\",\"2\":\"December 16, 2026\",\"3\":\"1\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92686,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":37.9286211000000008652932592667639255523681640625,\"long\":-122.0210960",
+   "{\"draw\":1,\"recordsTotal\":297,\"recordsFiltered\":297,\"data\":[{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\\\">GA202600033<\\/a>\",\"1\":\"The Catalight Foundation\",\"2\":\"December 16, 2026\",\"3\":\"1\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92686,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":37.9286211000000008652932592667639255523681640625,\"long\":-122.021096099999994066820363514125347137451171875,\"icon\":null,\"url\":\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\",\"content\":null,\"has_infowindow\":false}]},{\"0\":\"<a ",
    [
     "action",
     "view_id",
