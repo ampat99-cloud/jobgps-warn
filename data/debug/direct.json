@@ -26,8 +26,14 @@
   },
   "FL": {
    "ok": true,
-   "rows": 497,
+   "rows": 498,
    "sample": [
+    {
+     "company": "Electrostim Medical Services, Inc.",
+     "notice_date": "12-21-26",
+     "location": "3504 Cragmont Drive, Suite 100 TAMPA, FL, 33619",
+     "jobs": 68
+    },
     {
      "company": "Stryker Employment Company, LLC",
      "notice_date": "12-16-26",
@@ -39,18 +45,12 @@
      "notice_date": "12-04-26",
      "location": "8501 NW 90th Street MEDLEY, FL, 33166",
      "jobs": 75
-    },
-    {
-     "company": "Federal Highway Acquisition LLC, d/b/a The Big Easy Casino",
-     "notice_date": "12-01-26",
-     "location": "831 North Federal Highway HALLANDALE, FL, 33009",
-     "jobs": 256
     }
    ]
   },
   "MD": {
    "ok": true,
-   "rows": 128,
+   "rows": 270,
    "sample": [
     {
      "company": "The Catalight Foundation",
@@ -453,9 +453,6 @@
   }
  },
  "notes": {
-  "MD_notes": [
-   "https://www.labor.maryland.gov/employment/warn2025.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2025.shtml"
-  ],
   "RI_headers": [
    [
     "WARN Date",
@@ -627,7 +624,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'caa2e86579', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'a0bfa690c3', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },

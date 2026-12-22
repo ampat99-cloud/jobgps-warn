@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:05:44.813801+00:00",
+ "updated_at": "2026-12-22T17:50:53.412730+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -25,10 +25,10 @@
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1518,
+   "rows": 1517,
    "latest_notice": "2026-12-16",
    "status": "ok",
-   "error": "2026-12-21 19:57:07,930 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-22 17:41:27,261 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-19 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -56,8 +56,8 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 250,
-   "latest_notice": "2026-12-16",
+   "rows": 251,
+   "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -86,7 +86,7 @@
    "read_by": "direct reader"
   },
   "IL": {
-   "rows": 120,
+   "rows": 119,
    "latest_notice": "2026-12-16",
    "status": "ok",
    "read_by": "cleaner"
@@ -122,13 +122,13 @@
    "read_by": "direct reader"
   },
   "MD": {
-   "rows": 128,
+   "rows": 143,
    "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "direct reader"
   },
   "ME": {
-   "rows": 6,
+   "rows": 7,
    "latest_notice": "2026-09-09",
    "status": "ok",
    "read_by": "cleaner"
@@ -149,7 +149,7 @@
    "rows": 44,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-21 19:59:48,502 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-22 17:45:07,015 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
@@ -204,7 +204,7 @@
    "status": "state site blocks data-centre servers (403); JobGPS reads it in the user's browser instead"
   },
   "NY": {
-   "rows": 246,
+   "rows": 247,
    "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "cleaner"
@@ -228,7 +228,7 @@
    "read_by": "cleaner"
   },
   "PA": {
-   "rows": 70,
+   "rows": 69,
    "latest_notice": "2027-02-01",
    "status": "ok",
    "read_by": "raw columns"
@@ -255,7 +255,7 @@
    "rows": 60,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "2026-12-22 17:46:22,443 - retry.api - ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
@@ -283,7 +283,7 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 189,
+   "rows": 188,
    "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
@@ -292,7 +292,7 @@
    "rows": 930,
    "latest_notice": "2026-12-21",
    "status": "ok",
-   "read_by": "raw columns"
+   "read_by": "cleaner"
   },
   "WV": {
    "rows": 10,
