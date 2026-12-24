@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:55:05.086462+00:00",
+ "updated_at": "2026-12-24T17:47:54.150023+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -25,14 +25,14 @@
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1511,
+   "rows": 1506,
    "latest_notice": "2026-12-16",
    "status": "ok",
-   "error": "2026-12-23 17:38:32,925 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-24 17:31:50,611 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-19 (state site did not answer today: no data from the state site)"
   },
   "CO": {
-   "rows": 58,
+   "rows": 57,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
@@ -56,7 +56,7 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 251,
+   "rows": 245,
    "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "direct reader"
@@ -92,7 +92,7 @@
    "read_by": "cleaner"
   },
   "IN": {
-   "rows": 36,
+   "rows": 35,
    "latest_notice": "2026-11-12",
    "status": "ok",
    "read_by": "cleaner"
@@ -122,8 +122,8 @@
    "read_by": "direct reader"
   },
   "MD": {
-   "rows": 142,
-   "latest_notice": "2026-12-21",
+   "rows": 13,
+   "latest_notice": "2025-12-29",
    "status": "ok",
    "read_by": "direct reader"
   },
@@ -149,7 +149,7 @@
    "rows": 44,
    "latest_notice": "2026-12-08",
    "status": "ok",
-   "error": "2026-12-23 17:48:15,992 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-24 17:41:29,680 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
   },
   "MS": {
@@ -259,19 +259,19 @@
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
-   "rows": 137,
+   "rows": 136,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
   },
   "UT": {
-   "rows": 17,
+   "rows": 16,
    "latest_notice": "2026-10-30",
    "status": "ok",
    "read_by": "cleaner"
   },
   "VA": {
-   "rows": 79,
+   "rows": 78,
    "latest_notice": "2026-12-15",
    "status": "ok",
    "read_by": "cleaner"
@@ -283,13 +283,13 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 188,
+   "rows": 187,
    "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 930,
+   "rows": 929,
    "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "cleaner"

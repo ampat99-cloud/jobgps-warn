@@ -50,25 +50,25 @@
   },
   "MD": {
    "ok": true,
-   "rows": 271,
+   "rows": 142,
    "sample": [
     {
-     "company": "Toby\u00e2\u0080\u0099s Dinner Theatre",
-     "notice_date": "12/21/2026",
-     "location": "5900 Symphony Woods Road Columbia, MD 21044",
-     "jobs": 25
+     "company": "Lineage",
+     "notice_date": "1/3/2025",
+     "location": "3946 Federalsburg Highway Federalsburg, MD 21632",
+     "jobs": 37
     },
     {
-     "company": "The Catalight Foundation",
-     "notice_date": "12/01/2026",
-     "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
-     "jobs": 1
+     "company": "Federal Express Corporation",
+     "notice_date": "1/06/2025",
+     "location": "12000 Mexico Farms Rd SE Cumberland, MD 21502",
+     "jobs": 18
     },
     {
-     "company": "Enterprise Community Partners, Inc.",
-     "notice_date": "12/03/2026",
-     "location": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
-     "jobs": 292
+     "company": "Fila USA, Inc.",
+     "notice_date": "1/8/2025",
+     "location": "7630 Gambrills Cove Curtis Bay, MD 21226",
+     "jobs": 112
     }
    ]
   },
@@ -434,6 +434,9 @@
   }
  },
  "notes": {
+  "MD_notes": [
+   "https://www.labor.maryland.gov/employment/warn.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn.shtml"
+  ],
   "RI_headers": [
    [
     "WARN Date",
@@ -605,7 +608,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '3d4cea7d95', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'b0aa8aad98', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
