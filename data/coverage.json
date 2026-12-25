@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:47:54.150023+00:00",
+ "updated_at": "2026-12-25T17:44:42.667834+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -25,10 +25,10 @@
    "read_by": "cleaner"
   },
   "CA": {
-   "rows": 1506,
+   "rows": 1502,
    "latest_notice": "2026-12-16",
    "status": "ok",
-   "error": "2026-12-24 17:31:50,611 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2026-12-25 17:28:59,860 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-19 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -56,7 +56,7 @@
    "read_by": "cleaner"
   },
   "FL": {
-   "rows": 245,
+   "rows": 241,
    "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "direct reader"
@@ -122,10 +122,11 @@
    "read_by": "direct reader"
   },
   "MD": {
-   "rows": 13,
+   "rows": 12,
    "latest_notice": "2025-12-29",
    "status": "ok",
-   "read_by": "direct reader"
+   "error": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py:2598: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.dllr.state.md.us'. Adding certificate verification is strongly advised. See: https://urllib3future.readthedocs.io/en/latest/advanced-usage.html#tls-warnings | Traceback (most recent call last): | FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.warn-scraper/cache/md/warn2025.shtml.html'",
+   "read_by": "kept from 2026-12-24 (state site did not answer today: no data from the state site)"
   },
   "ME": {
    "rows": 7,
@@ -146,11 +147,9 @@
    "read_by": "direct reader"
   },
   "MO": {
-   "rows": 44,
-   "latest_notice": "2026-12-08",
-   "status": "ok",
-   "error": "2026-12-24 17:41:29,680 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
-   "read_by": "kept from 2026-12-10 (state site did not answer today: no data from the state site)"
+   "rows": 0,
+   "status": "no data from the state site",
+   "error": "2026-12-25 17:38:25,953 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError"
   },
   "MS": {
    "rows": 16,
@@ -204,13 +203,13 @@
    "status": "state site blocks data-centre servers (403); JobGPS reads it in the user's browser instead"
   },
   "NY": {
-   "rows": 248,
+   "rows": 250,
    "latest_notice": "2026-12-03",
    "status": "ok",
    "read_by": "cleaner"
   },
   "OH": {
-   "rows": 93,
+   "rows": 91,
    "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "direct reader"
@@ -255,11 +254,11 @@
    "rows": 59,
    "latest_notice": "2026-12-10",
    "status": "ok",
-   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "error": "2026-12-25 17:39:45,707 - retry.api - ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-14 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {
-   "rows": 136,
+   "rows": 135,
    "latest_notice": "2026-12-08",
    "status": "ok",
    "read_by": "direct reader"
@@ -283,13 +282,13 @@
    "read_by": "cleaner"
   },
   "WA": {
-   "rows": 187,
+   "rows": 186,
    "latest_notice": "2027-02-12",
    "status": "ok",
    "read_by": "cleaner"
   },
   "WI": {
-   "rows": 929,
+   "rows": 928,
    "latest_notice": "2026-12-21",
    "status": "ok",
    "read_by": "cleaner"
