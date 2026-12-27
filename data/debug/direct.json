@@ -49,9 +49,28 @@
    ]
   },
   "MD": {
-   "ok": false,
-   "rows": 0,
-   "sample": []
+   "ok": true,
+   "rows": 271,
+   "sample": [
+    {
+     "company": "Toby\u00e2\u0080\u0099s Dinner Theatre",
+     "notice_date": "12/21/2026",
+     "location": "5900 Symphony Woods Road Columbia, MD 21044",
+     "jobs": 25
+    },
+    {
+     "company": "The Catalight Foundation",
+     "notice_date": "12/01/2026",
+     "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
+     "jobs": 1
+    },
+    {
+     "company": "Enterprise Community Partners, Inc.",
+     "notice_date": "12/03/2026",
+     "location": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
+     "jobs": 292
+    }
+   ]
   },
   "DC": {
    "ok": true,
@@ -415,10 +434,6 @@
   }
  },
  "notes": {
-  "MD_notes": [
-   "https://www.labor.maryland.gov/employment/warn.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn.shtml",
-   "https://www.labor.maryland.gov/employment/warn2025.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2025.shtml"
-  ],
   "RI_headers": [
    [
     "WARN Date",
@@ -548,7 +563,7 @@
   },
   "GA_v2": {
    "status": 200,
-   "len": 118331,
+   "len": 118330,
    "ids_in_html": 0,
    "tr": 2,
    "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
@@ -590,7 +605,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'c999526ce7', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'f339b05c7b', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
