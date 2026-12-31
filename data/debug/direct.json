@@ -25,12 +25,27 @@
    ]
   },
   "FL": {
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1",
-   "where": [
-    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
-    "    raise HTTPError(http_error_msg, response=self)",
-    "requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"
+   "ok": true,
+   "rows": 498,
+   "sample": [
+    {
+     "company": "Electrostim Medical Services, Inc.",
+     "notice_date": "12-21-26",
+     "location": "3504 Cragmont Drive, Suite 100 TAMPA, FL, 33619",
+     "jobs": 68
+    },
+    {
+     "company": "Stryker Employment Company, LLC",
+     "notice_date": "12-16-26",
+     "location": "5307 Great Oak Drive LAKELAND, FL, 33815",
+     "jobs": 8
+    },
+    {
+     "company": "Pella\u2019s CWS-SF LLC",
+     "notice_date": "12-04-26",
+     "location": "8501 NW 90th Street MEDLEY, FL, 33166",
+     "jobs": 75
+    }
    ]
   },
   "MD": {
@@ -82,17 +97,32 @@
    ]
   },
   "RI": {
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://dlt.ri.gov/employers/worker-adjustment-and-retraining-notification-warn",
-   "where": [
-    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
-    "    raise HTTPError(http_error_msg, response=self)",
-    "requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://dlt.ri.gov/employers/worker-adjustment-and-retraining-notification-warn"
+   "ok": true,
+   "rows": 128,
+   "sample": [
+    {
+     "company": "Endeavors",
+     "notice_date": "2026-10-30",
+     "location": "Texas",
+     "jobs": 3
+    },
+    {
+     "company": "Hasbro, Inc.",
+     "notice_date": "2026-10-08",
+     "location": "Pawtucket, RI",
+     "jobs": 587
+    },
+    {
+     "company": "Conduent",
+     "notice_date": "2026-06-29",
+     "location": "United States",
+     "jobs": 1
+    }
    ]
   },
   "CO": {
    "ok": true,
-   "rows": 121,
+   "rows": 122,
    "sample": [
     {
      "company": "TIAA",
@@ -139,12 +169,27 @@
    ]
   },
   "GA": {
-   "ok": false,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.tcsg.edu/warn-public-view/",
-   "where": [
-    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
-    "    raise HTTPError(http_error_msg, response=self)",
-    "requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://www.tcsg.edu/warn-public-view/"
+   "ok": true,
+   "rows": 298,
+   "sample": [
+    {
+     "company": "Milhouse Forestry",
+     "notice_date": "December 29, 2026",
+     "location": "",
+     "jobs": 53
+    },
+    {
+     "company": "The Catalight Foundation",
+     "notice_date": "December 16, 2026",
+     "location": "",
+     "jobs": 1
+    },
+    {
+     "company": "Flock",
+     "notice_date": "December 2, 2026",
+     "location": "",
+     "jobs": 391
+    }
    ]
   },
   "NC": {
@@ -172,12 +217,27 @@
    ]
   },
   "NM": {
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dws.nm.gov/Rapid-Response",
-   "where": [
-    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
-    "    raise HTTPError(http_error_msg, response=self)",
-    "requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.dws.nm.gov/Rapid-Response"
+   "ok": true,
+   "rows": 9,
+   "sample": [
+    {
+     "company": "Atkore HDPE, LLC",
+     "notice_date": "4/27/26",
+     "location": "Bernalillo",
+     "jobs": 51
+    },
+    {
+     "company": "Conduent",
+     "notice_date": "6/29/26",
+     "location": "Bernalillo",
+     "jobs": 11
+    },
+    {
+     "company": "Sierra Lobo",
+     "notice_date": "9/15/26",
+     "location": "Otero",
+     "jobs": 242
+    }
    ]
   },
   "LA": {
@@ -374,6 +434,86 @@
   }
  },
  "notes": {
+  "RI_headers": [
+   [
+    "WARN Date",
+    "Date Received",
+    "Company Name",
+    "Location of Layoffs",
+    "Number Affected",
+    "Effective Date",
+    "Closing Yes/No",
+    "Union Yes/No",
+    "Union Address",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "WARN Date",
+    "Date Received",
+    "Company Name",
+    "Location of Layoffs",
+    "Number Affected",
+    "Effective Date",
+    "Closing Yes/No",
+    "Union Yes/No",
+    "Union Address",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "WARN Date",
+    "Date Received",
+    "Company Name",
+    "Location of Layoffs",
+    "Number Affected",
+    "Effective Date",
+    "Closing Yes/No",
+    "Union Yes/No",
+    "Union Address",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "WARN Date",
+    "Date Received",
+    "Company Name (* Denotes Covid 19 Related WARN)",
+    "Location of Layoffs",
+    "Number Affected",
+    "Effective Date",
+    "Closing Yes/No",
+    "Union Yes/No",
+    "Union Address",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
   "CO_headers": [
    [
     "Company",
@@ -421,6 +561,75 @@
    "Name": "None",
    "Html": "<div class=\"com-wrapper search-results__section\"><div class=\"p-1\">\r\n<div class=\"row\">\r\n    <div class=\"col-12 col-md-12 col-lg-12\">\r\n        <div class=\"search-results__section-content\">\r\n            <div><a class=\"content-title-link\" href=\"\" target=\"_blank\" rel=\"noopener noreferrer\"></a></div>\r\n            <div><h3>HealthEdge, d/b/a UST HealthProof</h3>\n<ul>\n    <li><strong>Site address: </strong>160 West Fort St., 5th Floor, Detroit, MI 48226</li>\n    <li><strong>County:</strong> Wayne</li>\n    <li><strong>Type of company action:</strong> Permanent layoff</li>\n    <li><strong>Reason for company action:</strong> Not reported</li>\n    <li><strong>Layoff date:</strong>&nbsp;1/4/2027</li>\n    <li><strong>Number of jobs impacted:</strong> 11</li>\n</ul></div>\r\n            <div>\r\n                \r\n                                    Layoff\r\n                                \r\n                                    2026\r\n                                \r\n                                    Wayne\r\n                                \r\n            </div>\r\n        </div>\r\n    </div>\r\n</div>\r\n</div></div>"
   },
+  "GA_v2": {
+   "status": 200,
+   "len": 118330,
+   "ids_in_html": 0,
+   "tr": 2,
+   "gvDT": "99999 */ }\n\t\t\t.admin-bar .fancybox__container { margin-top: 32px; }\n/*# sourceURL=gravityview-fancybox-init-inline-css */\n</style>\n\t\t<script type=\"text/javascript\">\n\t\t\t(function() {\n\t\t\t\tif ( ! window.gvDTglobals ) {\n\t\t\t\t\twindow.gvDTglobals = [];\n\t\t\t\t}\n\n\t\t\t\tconst config = {\"processing\":true,\"deferRender\":true,\"serverSide\":true,\"retrieve\":true,\"stateSave\":true,\"stateDuration\":-1,\"lengthMenu\":[[10,25,50,-1],[10,25,50,\"All\"]],\"language\":{\"processing\":\"Loading data&hellip;\",\"zeroRecords\":\"No entries match your request.\",\"emptyTable\":\"This search returned no results.\",\"emptyServerResponse\":\"The server returned an empty response. Check the server logs for more details.\",\"loadError\":\"This table could not load. Please try again.\",\"retry\":\"Retry\",\"errorDetails\":\"Error details (visible to admins only",
+   "dataTable": "rity=\"sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B\" crossorigin=\"anonymous\" />\n<link rel='stylesheet' id='datatables-css' href='https://cdn.datatables.net/1.12.1/css/jquery.dataTables.min.css' media='all' />\n<link rel='stylesheet' id='datatables-responsive-css' href='https://cdn.datatables.net/responsive/2.3.0/css/responsive.dataTables.min.css' media='all' />\n<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v6.5.0/css/v4-shims.css' media='all' integrity=\"sha384-Gchs3pk5vJ6rNXyLYEW0h4LxMtAZtY6TI1xrFSBYD6AVTmQTwqBWkrQgHYjVFH98\" crossorigin=\"anonymous\" />\n<style id=\"global-styles-inline-css\">\n:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--w",
+   "gv-container": "b9c06eff7394bde17d6003e1fb372bc62b79eb19fec15915c05e1&quot;}\" data-gv-history=\"1\"><div id=\"gv-view-77460-1\" class=\"gv-template-datatables\"><div id=\"gv-datatables-77460\" class=\"gv-datatables-container gv-container gv-container-77460 gv-container-no-results\">\n<section data-gv-entries=\"gv-view-77460-1\" class=\"gv-entries\" role=\"region\" aria-labelledby=\"gv-view-77460-1-entries-label gv-view-77460-title\"><h2 id=\"gv-view-77460-1-entries-label\" class=\"gv-entries-title screen-reader-text\">Results</h2><table data-viewid=\"77460\" class=\"gv-datatables display dataTable  nowrap\">\n\t<thead>\n\t\t\t\t<tr>\n\t\t\t<th id=\"gv-field-57-96\" class=\"gv-field-57-96 \"  scope=\"col\"><span class=\"gv-field-label\">GA WARN ID</span></th><th id=\"gv-field-57-4\" class=\"gv-field-57-4 \"  scope=\"col\"><span class=\"gv-field-label\">Compan",
+   "view_id": "77460",
+   "gravityview/v1": "iew-title\" hidden>, WFD WARN Notice (Public)</span><div class=\"gv-view-scaffold gv-view-scaffold--bare\"><div class=\"gv-view-output\" data-view-id=\"77460\" data-gv-endpoint=\"https://www.tcsg.edu/wp-json/gravityview/v1/views/77460/refresh\" data-gv-nonce=\"\" data-gv-scope=\"{&quot;post_id&quot;:77462,&quot;embed&quot;:&quot;523d5378892e&quot;,&quot;embed_state&quot;:&quot;eyJ2IjoxLCJzaXRlIjoxLCJ2aWV3Ijo3NzQ2MCwicG9zdCI6Nzc0NjIsInVzZXIiOjAsImVtYmVkIjoiNTIzZDUzNzg4OTJlIiwiYXR0cyI6eyJpZCI6Nzc0NjAsImNsYXNzIjoiIiwiZGV0YWlsIjpudWxsfX0.d5af087bbb0b9c06eff7394bde17d6003e1fb372bc62b79eb19fec15915c05e1&quot;}\" data-gv-history=\"1\"><div id=\"gv-view-77460-1\" class=\"gv-template-datatables\"><div id=\"gv-datatables-77460\" class=\"gv-datatables-container gv-container gv-container-77460 gv-container-no-results\">\n<se",
+   "Showing": "\"sort_ascending\":\": activate to sort column ascending\",\"sort_descending\":\": activate to sort column descending\"},\"length_menu\":\"Show _MENU_ entries\",\"empty_table\":\"No data available in table\",\"info\":\"Showing _START_ to _END_ of _TOTAL_ entries\",\"info_empty\":\"Showing 0 to 0 of 0 entries\",\"info_filtered\":\"(filtered from _MAX_ total entries)\",\"zero_records\":\"No matching records found\",\"search\":\"Search:\",\"all_selected_text\":\"All items on this page were selected. \",\"select_all_link\":\"Select all pages\",\"clear_selection\":\"Clear Selection.\",\"pagination\":{\"all\":\"All\",\"next\":\"Next\",\"previous\":\"Previous\"},\"select\":{\"rows\":{\"0\":\"\",\"_\":\": Selected %d rows\",\"1\":\": Selected 1 row\"}},\"datepicker\":{\"dayNames\":[\"Sunday\",\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\"],\"dayNamesShort\":[\"Sun\",\"M",
+   "table_rows": 0,
+   "rest": [
+    403,
+    "{\"code\":\"rest_forbidden\",\"message\":\"You are not allowed to view this content.\",\"data\":{\"status\":403}}"
+   ],
+   "rest_rows": 0,
+   "datatables_rows": 298
+  },
+  "GA_cfg": {
+   "keys": [
+    "processing",
+    "deferRender",
+    "serverSide",
+    "retrieve",
+    "stateSave",
+    "stateDuration",
+    "lengthMenu",
+    "language",
+    "canSeeDiagnostics",
+    "gvExportError",
+    "ajax",
+    "stateKey",
+    "pageLength",
+    "primaryFormId",
+    "columns",
+    "columnDefs",
+    "order",
+    "inlineEditRefresh",
+    "searching"
+   ],
+   "ajax": {
+    "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
+    "type": "POST",
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'bcf2fb54a8', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+   },
+   "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
+  },
+  "GA_response_head": [
+   200,
+   "{\"draw\":1,\"recordsTotal\":298,\"recordsFiltered\":298,\"data\":[[\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92749\\/\\\">202600035<\\/a>\",\"Milhouse Forestry\",\"December 29, 2026\",\"53\",\"\"],{\"0\":\"<a data-gv-export-label=\\\"1\\\" href=\\\"https:\\/\\/www.tcsg.edu\\/warn-public-view\\/entry\\/92686\\/\\\">GA202600033<\\/a>\",\"1\":\"The Catalight Foundation\",\"2\":\"December 16, 2026\",\"3\":\"1\",\"4\":\"\",\"gv_marker\":[{\"mode\":\"address\",\"entry_id\":92686,\"address_field_id\":9,\"lat_field_id\":null,\"long_field_id\":null,\"lat\":37.9286211000000008652932592667639255523681640625,\"long\":-122.0210960999",
+   [
+    "action",
+    "view_id",
+    "post_id",
+    "embed",
+    "nonce",
+    "getData",
+    "hideUntilSearched",
+    "setUrlOnSearch",
+    "noEntriesOption",
+    "redirectURL",
+    "configHash",
+    "shortcode_atts[id]",
+    "shortcode_atts[class]",
+    "shortcode_atts[detail]",
+    "shortcode_atts[embed_state]"
+   ]
+  ],
   "pdf_last_rows": [
    [
     [
@@ -596,6 +805,130 @@
      "89",
      "",
      "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -1259,6 +1592,36 @@
     89
    ]
   ],
+  "NM_pdfs": [
+   [
+    "2026_WARN.pdf",
+    [
+     "NOTICE DATE",
+     "JOB SITE NAME",
+     "COUNTY NAME",
+     "WDA NAME",
+     "TOTAL LAYOFF NUMBER",
+     "LAYOFF DATE",
+     "RECEIVED DATE",
+     "CITY NAME"
+    ],
+    5
+   ],
+   [
+    "2025_WARN.pdf",
+    [
+     "NOTICE DATE",
+     "JOB SITE NAME",
+     "COUNTY NAME",
+     "WDA NAME",
+     "TOTAL LAYOFF NUMBER",
+     "LAYOFF DATE",
+     "RECEIVED DATE",
+     "CITY NAME"
+    ],
+    4
+   ]
+  ],
   "LA_pdfs": [
    [
     "WarnNotices2025.pdf",
@@ -1869,8 +2232,8 @@
   "TX_twc": {
    "rows": 0,
    "errors": [
-    "2026: HTTPError: 403 Client Error: Forbidden for url: https://www.twc.texas.gov/sites/default/files/oei/docs/warn-act-listings-2026-twc.xlsx",
-    "2025: HTTPError: 403 Client Error: Forbidden for url: https://www.twc.texas.gov/sites/default/files/oei/docs/warn-act-listings-2025-twc.xlsx"
+    "2026: BadZipFile: File is not a zip file",
+    "2025: BadZipFile: File is not a zip file"
    ]
   },
   "TX_sample": [
