@@ -26,7 +26,7 @@
   },
   "FL": {
    "ok": true,
-   "rows": 498,
+   "rows": 228,
    "sample": [
     {
      "company": "Electrostim Medical Services, Inc.",
@@ -50,8 +50,14 @@
   },
   "MD": {
    "ok": true,
-   "rows": 271,
+   "rows": 130,
    "sample": [
+    {
+     "company": "Nexion Health Managment, Inc.",
+     "notice_date": "12/30/2026",
+     "location": "6937 Warfield Avenue Sykesville, MD 21784",
+     "jobs": 163
+    },
     {
      "company": "Toby\u00e2\u0080\u0099s Dinner Theatre",
      "notice_date": "12/21/2026",
@@ -63,18 +69,12 @@
      "notice_date": "12/01/2026",
      "location": "2730 Shadelands Drive Walnut Creek, CA 94598",
      "jobs": 1
-    },
-    {
-     "company": "Enterprise Community Partners, Inc.",
-     "notice_date": "12/03/2026",
-     "location": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
-     "jobs": 292
     }
    ]
   },
   "DC": {
    "ok": true,
-   "rows": 55,
+   "rows": 18,
    "sample": [
     {
      "company": "Elior North America",
@@ -194,7 +194,7 @@
   },
   "NC": {
    "ok": true,
-   "rows": 120,
+   "rows": 31,
    "sample": [
     {
      "company": "Avelo Airlines, Inc.",
@@ -218,7 +218,7 @@
   },
   "NM": {
    "ok": true,
-   "rows": 9,
+   "rows": 5,
    "sample": [
     {
      "company": "Atkore HDPE, LLC",
@@ -242,25 +242,25 @@
   },
   "LA": {
    "ok": true,
-   "rows": 45,
+   "rows": 21,
    "sample": [
     {
-     "company": "Dr. Reddy\u2019s Laboratories 8800 Line Ave Shreveport, LA 71106",
-     "notice_date": "1/7/25",
-     "location": "",
-     "jobs": 107
+     "company": "Westlake Corporation",
+     "notice_date": "12/15/25",
+     "location": "330 Belden Street Lake Charles, LA 70601",
+     "jobs": 121
     },
     {
-     "company": "International Paper Company 4537 Hwy 480 Campti, LA 71411",
-     "notice_date": "2/13/25",
-     "location": "",
-     "jobs": 481
+     "company": "McGlinchey Stafford PLLC",
+     "notice_date": "1/13/26",
+     "location": "601 Poydras Street, Suite 1200 New Orleans, LA 70130",
+     "jobs": 101
     },
     {
-     "company": "Boeing Company 13800 Old Gentilly Rd New Orleans, LA 70129",
-     "notice_date": "2/15/25",
-     "location": "",
-     "jobs": 89
+     "company": "Denka Performance Elastomer LLC",
+     "notice_date": "1/30/26",
+     "location": "560 Highway 44 LaPlace, LA 70068",
+     "jobs": 45
     }
    ]
   },
@@ -295,11 +295,11 @@
   },
   "MO": {
    "ok": false,
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2026",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2027",
    "where": [
     "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status",
     "    raise HTTPError(http_error_msg, response=self)",
-    "requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2026"
+    "requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://jobs.mo.gov/warn/2027"
    ]
   },
   "WV": {
@@ -434,6 +434,12 @@
   }
  },
  "notes": {
+  "MD_notes": [
+   "https://www.labor.maryland.gov/employment/warn2026.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2026.shtml"
+  ],
+  "DC_notes": [
+   "2027: 404 Client Error: Not Found for url: https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2027"
+  ],
   "RI_headers": [
    [
     "WARN Date",
@@ -605,7 +611,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'bcf2fb54a8', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'df24120b9b', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
@@ -726,98 +732,6 @@
    [
     [
      "",
-     "Brunswick County",
-     "202500065",
-     "12/22/2025",
-     "12/22/2025",
-     "2/27/2026",
-     "Railcrew Xpress (RCX)",
-     "Closure",
-     "Permanent",
-     "4",
-     "407 Old Mill Road NE",
-     "Leland",
-     ""
-    ],
-    [
-     "",
-     "Mecklenburg County",
-     "202500065",
-     "12/22/2025",
-     "12/22/2025",
-     "2/27/2026",
-     "Railcrew Xpress (RCX)",
-     "Closure",
-     "Permanent",
-     "18",
-     "112 S. Ramsey Street",
-     "Charlotte",
-     ""
-    ],
-    [
-     "",
-     "Rutherford County",
-     "202500065",
-     "12/22/2025",
-     "12/22/2025",
-     "2/27/2026",
-     "Railcrew Xpress (RCX)",
-     "Closure",
-     "Permanent",
-     "2",
-     "279 Bostic Yard Road",
-     "Bostic",
-     ""
-    ],
-    [
-     "",
-     "Catawba County",
-     "202500066",
-     "12/29/2025",
-     "12/30/2025",
-     "12/31/2025",
-     "Kroehler Furniture Co.",
-     "Closure",
-     "Permanent",
-     "275",
-     "1800 Conover Blvd E",
-     "Conover",
-     ""
-    ],
-    [
-     "",
-     "Total Sum Count",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "7365",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "",
-     "89",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ]
-   ],
-   [
-    [
-     "",
      "",
      "",
      "",
@@ -875,112 +789,6 @@
      "",
      "",
      ""
-    ]
-   ],
-   [
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ]
-   ],
-   [
-    [
-     "SafeSource Direct, L.L.C. \u2013 MMF PPE Manufacturing Facility",
-     "8/22/25",
-     "10/21/25",
-     "87",
-     "PPE Manufacturing (Man-Made Fiber)"
-    ],
-    [
-     "SafeSource Direct, L.L.C. \u2013 MMF Facility (Second WARN)",
-     "9/16/25",
-     "11/25/25",
-     "56",
-     "PPE Manufacturing (Man-Made Fiber)"
-    ],
-    [
-     "SafeSource Direct, L.L.C. \u2013 Nitrile Plant Facility",
-     "8/22/25",
-     "10/21/25",
-     "454",
-     "PPE / Chemical Manufacturing"
-    ],
-    [
-     "Ensco Offshore LLC \u2013 DS-18 Drilling Rig",
-     "12/5/25",
-     "2/10/26",
-     "75",
-     "Offshore Oil & Gas Drilling"
-    ],
-    [
-     "The Service Companies, Inc. (Full Service Systems Corp.) \u2013 Horseshoe Bossier City",
-     "12/2/25",
-     "2/1/26",
-     "76",
-     "Hospitality / Facilities Services"
-    ],
-    [
-     "General Dynamics Information Technology (GDIT)",
-     "Not specified",
-     "11/14/25",
-     "103",
-     "IT Services / Federal Contracting"
     ]
    ],
    [
@@ -1555,22 +1363,7 @@
   "NC_pdfs": [
    [
     "open",
-    [
-     "",
-     "County",
-     "Warn Number",
-     "Date of Notice",
-     "Date Received by NC",
-     "Effective Date",
-     "WARN Notice: WARN Notice Name",
-     "WARN notice type",
-     "Type of layoff or closure",
-     "Number affected at this location",
-     "Address 1",
-     "City",
-     ""
-    ],
-    31
+    "HTTPError: 404 Client Error: Not Found for url: https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2027/open"
    ],
    [
     "open",
@@ -1589,7 +1382,7 @@
      "City",
      ""
     ],
-    89
+    31
    ]
   ],
   "NM_pdfs": [
@@ -1606,34 +1399,9 @@
      "CITY NAME"
     ],
     5
-   ],
-   [
-    "2025_WARN.pdf",
-    [
-     "NOTICE DATE",
-     "JOB SITE NAME",
-     "COUNTY NAME",
-     "WDA NAME",
-     "TOTAL LAYOFF NUMBER",
-     "LAYOFF DATE",
-     "RECEIVED DATE",
-     "CITY NAME"
-    ],
-    4
    ]
   ],
   "LA_pdfs": [
-   [
-    "WarnNotices2025.pdf",
-    [
-     "Company Name",
-     "Notice Date",
-     "Layoff Date",
-     "Employees Affected",
-     "Industry"
-    ],
-    25
-   ],
    [
     "WarnNotices2026.pdf",
     [
@@ -1673,11 +1441,11 @@
   ],
   "HI_letters": [
    [
-    "https://labor.hawaii.gov/wdc/2026-warn-notices/",
+    "https://labor.hawaii.gov/wdc/2027-warn-notices/",
     "HTTPError"
    ],
    [
-    "https://labor.hawaii.gov/wdc/2025-warn-notices/",
+    "https://labor.hawaii.gov/wdc/2026-warn-notices/",
     "HTTPError"
    ],
    [
@@ -1979,6 +1747,10 @@
   ],
   "NV_pdfs": [
    [
+    "WARN_and_NonWARN_Master_w_Logo_2027.pdf",
+    "HTTPError: 404 Client Error: Not Found for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2027.pdf"
+   ],
+   [
     "WARN_and_NonWARN_Master_w_Logo_2026.pdf",
     [
      "Received Date",
@@ -1991,10 +1763,6 @@
      "Notification (WARN, Non- WARN)"
     ],
     0
-   ],
-   [
-    "WARN_and_NonWARN_Master_w_Logo_2025.pdf",
-    "HTTPError: 404 Client Error: Not Found for url: https://detr.nv.gov/content/media/WARN_and_NonWARN_Master_w_Logo_2025.pdf"
    ]
   ],
   "ND_pdfs": [
@@ -2232,8 +2000,8 @@
   "TX_twc": {
    "rows": 0,
    "errors": [
-    "2026: BadZipFile: File is not a zip file",
-    "2025: BadZipFile: File is not a zip file"
+    "2027: BadZipFile: File is not a zip file",
+    "2026: BadZipFile: File is not a zip file"
    ]
   },
   "TX_sample": [
