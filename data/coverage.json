@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:48:06.539516+00:00",
+ "updated_at": "2027-01-02T17:34:18.251809+00:00",
  "keep_days": 400,
  "states": {
   "AK": {
@@ -19,8 +19,8 @@
    "status": "not published: Arkansas keeps WARN notices confidential by law (A.C.A. 11-10-314)"
   },
   "AZ": {
-   "rows": 25,
-   "latest_notice": "2026-09-15",
+   "rows": 58,
+   "latest_notice": "2026-12-18",
    "status": "ok",
    "read_by": "cleaner"
   },
@@ -28,7 +28,7 @@
    "rows": 1489,
    "latest_notice": "2026-12-16",
    "status": "ok",
-   "error": "2027-01-01 18:30:43,263 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2027-01-02 17:10:26,040 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-19 (state site did not answer today: no data from the state site)"
   },
   "CO": {
@@ -77,7 +77,7 @@
    "rows": 111,
    "latest_notice": "2026-12-03",
    "status": "ok",
-   "error": "2027-01-01 18:39:46,421 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "2027-01-02 17:20:26,091 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
    "read_by": "kept from 2026-12-29 (state site did not answer today: no data from the state site)"
   },
   "ID": {
@@ -149,7 +149,7 @@
   "MO": {
    "rows": 0,
    "status": "no data from the state site",
-   "error": "2027-01-01 18:42:22,096 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError"
+   "error": "2027-01-02 17:28:30,143 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError"
   },
   "MS": {
    "rows": 0,
@@ -252,7 +252,7 @@
    "rows": 61,
    "latest_notice": "2026-12-18",
    "status": "ok",
-   "error": "2027-01-01 18:43:43,127 - retry.api - AssertionError:  in warn.utils.get_url, retrying in 30 seconds... | Traceback (most recent call last): | AssertionError",
+   "error": "Traceback (most recent call last): | raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
    "read_by": "kept from 2026-12-31 (state site did not answer today: state site refuses automated reading today (403))"
   },
   "TX": {

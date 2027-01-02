@@ -435,7 +435,7 @@
  },
  "notes": {
   "MD_notes": [
-   "https://www.labor.maryland.gov/employment/warn2026.shtml: 403 Client Error: Forbidden for url: https://www.labor.maryland.gov/employment/warn2026.shtml"
+   "https://www.labor.maryland.gov/employment/warn2026.shtml: 404 Client Error: Not Found for url: https://www.labor.maryland.gov/employment/warn2026.shtml"
   ],
   "DC_notes": [
    "2027: 404 Client Error: Not Found for url: https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2027"
@@ -611,7 +611,7 @@
    "ajax": {
     "url": "https://www.tcsg.edu/wp-admin/admin-ajax.php",
     "type": "POST",
-    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': 'df24120b9b', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
+    "data": "{'action': 'gv_datatables_data', 'view_id': 77460, 'post_id': 77462, 'embed': '523d5378892e', 'nonce': '776cbbcb62', 'getData': False, 'hideUntilSearched': '0', 'setUrlOnSearch': True, 'noEntriesOption': 0, 'redirectURL': '', 'configHash': '4375c1866dbe', 'shortcode_atts': {'id': 77460, 'class': '',"
    },
    "columns": "[{'name': 'gv_96', 'sortName': '96', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'uid'}, {'name': 'gv_4', 'sortName': '4', 'width': None, 'form_id': '57', 'className': '', 'type': 'string', 'field_type': 'text'}, {'name': 'gv_date_created', 'sortName': 'date_created', 'width': None, 'form_id': '57', 'className': '', 'type': 'num', 'field_type': 'date'}, {'name'"
   },
